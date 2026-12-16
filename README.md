@@ -15,7 +15,34 @@ Amaç: Almanya'dan Türkiye'ye tatil için turist yönlendiren ve/veya Türkiye'
 - `RAPOR.md`: kategorili okunabilir rapor (ana liste tabloları, adaylar, elenenler).
 - `YONTEM-VE-SINIRLAR.md`: yöntem, doğrulama etiketleri, bilinen eksikler.
 
-## Kategoriler
+
+## 13 kategoriye göre ayrım (güncelleme 16.12.2026)
+653 firmanın her biri TEK bölümde; Türkiye merkezli firmalar (126) ayrı bölümde, ana iş kolu sütunda yazılı.
+- `data/firmalar-13-kategori.csv` / `.tsv`: bölüm, firma, merkez, ana liste durumu, ikincil kategoriler, karar yöntemi.
+- `KATEGORILER-13.md`: bölüm bölüm okunabilir tablo ve karar kuralları.
+
+Kararlar 13 ayrı ajanın ad/tür sütununa dayalı sınıflandırmasıyla verildi; firma siteleri tek tek açılarak doğrulanmadı. 27 çakışma öncelik kuralıyla çözüldü, 101 firma yalnız "KISMEN", 32 firma eski kategoriden tahmini atandı, 4 firma sınıflandırılamadı (`karar_yontemi` sütunu).
+
+| Bölüm | Firma |
+|---|---|
+| Online seyahat platformları (OTA) | 108 |
+| Tur operatörleri | 148 |
+| Seyahat acenteleri | 47 |
+| Yat kiralama ve charter firmaları | 70 |
+| Yat kiralama pazaryerleri | 49 |
+| Denizcilik kulüpleri ve yelken okulları | 11 |
+| Firmalar arası iş platformları (B2B) | 32 |
+| Dernekler ve meslek birlikleri | 12 |
+| Medya ve yayın kuruluşları | 28 |
+| Turizm ve yatçılık fuarları | 7 |
+| Sosyal medya ve reklam platformları | 5 |
+| Alternatif pazarlama kanalları | 6 |
+| Türkiye merkezli firmalar | 126 |
+| Sınıflandırılamadı | 4 |
+
+Sosyal medya, reklam ve alternatif pazarlama KANALLARI için ayrı araştırma ayrı depodadır: https://github.com/ahmetpulat-turkai/almanya-turkiye-sosyal-medya-alternatif-pazarlama-16-12
+
+## Eski kategoriler (ilk ayrım)
 | Kategori | EVET | ADAY | HAYIR |
 |---|---|---|---|
 | 1 Çevrimiçi platformlar, OTA, meta, ilan portalları | 25 | 89 | 2 |

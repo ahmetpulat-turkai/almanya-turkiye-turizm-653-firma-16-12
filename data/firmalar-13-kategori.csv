@@ -1,0 +1,654 @@
+no,bolum,ad,tur,web,merkez_ulke,tr_merkezli_ana_is_kolu,ikincil_kategoriler,karar_yontemi,durum_ana_liste,dogrulama,yeniden_kontrol,eksik_nedeni
+1,Online seyahat platformları (OTA),CHECK24 Reise,OTA/Meta,urlaub.check24.de,DE,,,ASIL,EVET,doğrulandı,V1:doğrulandı,
+2,Online seyahat platformları (OTA),e-domizil,FeWo-Marktplatz,e-domizil.ch,DE,,,ASIL,EVET,DÜZELTME,V2:DÜZELTME,
+3,Online seyahat platformları (OTA),eDreams,OTA,edreams.de,ES,,,ASIL,EVET,doğrulandı,V1:doğrulandı,
+4,Online seyahat platformları (OTA),Eurowings Holidays,Pauschalreise-Veranstalter (Airline-Tochter),https://holidays.eurowings.com,DE,,,yalnız KISMEN,EVET,doğrulandı,V2:doğrulandı,
+5,Online seyahat platformları (OTA),FerienPiraten,Deal,ferienpiraten.ch,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),EVET,doğrulandı,V1:doğrulandı,
+6,Online seyahat platformları (OTA),Holidayguru,Deal,holidayguru.ch,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),EVET,DÜZELTME,V2:DÜZELTME,
+7,Online seyahat platformları (OTA),Holidu,FeWo-Marktplatz,holidu.de,DE,,,ASIL,EVET,doğrulanamadı,V2:doğrulanamadı,
+8,Online seyahat platformları (OTA),HomeToGo,FeWo-Marktplatz,hometogo.de,DE,,,ASIL,EVET,doğrulandı,V2:doğrulandı,
+9,Online seyahat platformları (OTA),Hotel.de,OTA,hotel.de,DE,,,ASIL,EVET,doğrulandı,V2:doğrulandı,
+10,Online seyahat platformları (OTA),HRS,OTA,hrs.de,DE,,,ASIL,EVET,doğrulandı,V1:doğrulandı,
+11,Online seyahat platformları (OTA),KAYAK,Meta,kayak.de,CH,,,ASIL,EVET,doğrulandı,V1:doğrulandı,
+13,Online seyahat platformları (OTA),Opodo,OTA,opodo.de,ES,,,ASIL,EVET,doğrulandı,V1:doğrulandı,
+14,Online seyahat platformları (OTA),reisen-ist-besonders.de,Portal,reisen-ist-besonders.de,DE,,,yalnız KISMEN,EVET,doğrulandı,V1:doğrulandı,
+15,Online seyahat platformları (OTA),reisenvergleichsportal.de,Meta,reisenvergleichsportal.de,DE,,,ASIL,EVET,DÜZELTME,V1:DÜZELTME,
+16,Online seyahat platformları (OTA),reiseportal24,Deal,reiseportal24.de,DE,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),EVET,doğrulandı,V1:doğrulandı,
+17,Online seyahat platformları (OTA),Reiseuhu,Deal,reiseuhu.de,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),EVET,doğrulandı,V1:doğrulandı,
+18,Online seyahat platformları (OTA),sonnenklar.TV,OTA,sonnenklar.tv,DE,,,ASIL,EVET,doğrulandı,V1:doğrulandı,
+20,Online seyahat platformları (OTA),swoodoo,Meta,swoodoo.com,CH,,,ASIL,EVET,doğrulandı,V1:doğrulandı,
+21,Online seyahat platformları (OTA),trivago,Meta,trivago.de,NL,,,ASIL,EVET,DÜZELTME,V1:DÜZELTME,
+22,Online seyahat platformları (OTA),Urlaubsguru,Deal/Meta,urlaubsguru.de,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),EVET,doğrulandı,V1:doğrulandı,
+23,Online seyahat platformları (OTA),Urlaubspiraten,Deal,urlaubspiraten.de,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),EVET,doğrulandı,V1:doğrulandı,
+24,Online seyahat platformları (OTA),Urlaubspiraten.at,Deal,urlaubspiraten.at,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),EVET,doğrulandı,V2:doğrulandı,
+25,Online seyahat platformları (OTA),Urlaubstracker,Deal,urlaubstracker.de,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),EVET,doğrulandı,V1:doğrulandı,
+26,Online seyahat platformları (OTA),ab-in-den-urlaub.de,OTA,ab-in-den-urlaub.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+27,Online seyahat platformları (OTA),ab-ins-blaue.de,OTA,ab-ins-blaue.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+28,Online seyahat platformları (OTA),Agoda,OTA,agoda.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+335,Online seyahat platformları (OTA),Airbnb,FeWo-Marktplatz,airbnb.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+29,Online seyahat platformları (OTA),Animod,Hotelgutschein/Deal,animod.de,DE,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,kısmen,,TEK-KAYNAK
+338,Online seyahat platformları (OTA),atraveo,FeWo-Marktplatz,atraveo.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+339,Online seyahat platformları (OTA),Belvilla,FeWo-Marktplatz,belvilla.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+195,Online seyahat platformları (OTA),Billig-in-die-Tuerkei,Türkiye last-minute,billig-in-die-tuerkei.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK/OKUNAMADI
+30,Online seyahat platformları (OTA),Booking.com,OTA,booking.com,NL,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+350,Online seyahat platformları (OTA),Casamundo,FeWo-Marktplatz,casamundo.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+31,Online seyahat platformları (OTA),Check24 Mietwagen,Meta,check24.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+32,Online seyahat platformları (OTA),Clickstay,Villa-Portal,clickstay.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+468,Online seyahat platformları (OTA),Cluburlaub.de,Cluburlaub-Portal,cluburlaub.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+33,Online seyahat platformları (OTA),Condor,Airline,condor.com,DE,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,OKUNAMADI
+34,Online seyahat platformları (OTA),Cruiseportal24,Kreuzfahrt-OTA,cruiseportal24.com,DE,,,ASIL,ADAY,doğrulandı,,
+36,Online seyahat platformları (OTA),Dreamlines,Kreuzfahrt-OTA,dreamlines.de,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+39,Online seyahat platformları (OTA),Expedia,OTA,expedia.de,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+361,Online seyahat platformları (OTA),Ferienhaus.de,FeWo-Marktplatz,ferienhaus.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+40,Online seyahat platformları (OTA),Ferienhausmiete.de,FeWo,ferienhausmiete.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+41,Online seyahat platformları (OTA),Ferienmieter,FeWo,ferienmieter.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+42,Online seyahat platformları (OTA),Ferienunterkunft-direkt,FeWo,ferienunterkunft-direkt.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+43,Online seyahat platformları (OTA),Ferienwohnungen.de,FeWo,ferienwohnungen.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+44,Online seyahat platformları (OTA),fluege.de,OTA,fluege.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+45,Online seyahat platformları (OTA),Flugladen,OTA,flugladen.de,NL,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+47,Online seyahat platformları (OTA),GetYourGuide,Touren-OTA,getyourguide.de,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+48,Online seyahat platformları (OTA),Hapimag,FeWo,hapimag.com,,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+49,Online seyahat platformları (OTA),Holiday-Counter,Portal,holiday-counter.de,DE,,,tahmini (eski kategoriden),ADAY,kısmen,,TEK-KAYNAK
+50,Online seyahat platformları (OTA),HolidayCheck,Meta/Bewertung,holidaycheck.de,DE,,Medya ve yayın kuruluşları,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+51,Online seyahat platformları (OTA),HolidayPlatz,OTA,holidayplatz.de,DE,,,ASIL,ADAY,DÜZELTME,V1:DÜZELTME,
+52,Online seyahat platformları (OTA),Interchalet,FeWo,interchalet.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+373,Online seyahat platformları (OTA),Interhome,FeWo-Marktplatz,interhome.de,CH,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+545,Online seyahat platformları (OTA),Kaufland Reisen,Retail-Reise,kaufland-reisen.de,,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+53,Online seyahat platformları (OTA),Kreuzfahrtberater,Kreuzfahrt-OTA,kreuzfahrtberater.de,DE,,,ASIL,ADAY,doğrulandı,,
+54,Online seyahat platformları (OTA),Kreuzfahrten.de,Kreuzfahrt-OTA,kreuzfahrten.de,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+55,Online seyahat platformları (OTA),Kreuzfahrtpiraten,Kreuzfahrt-Deal,kreuzfahrtpiraten.de,,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,doğrulanamadı,,TEK-KAYNAK
+56,Online seyahat platformları (OTA),lastminute.de,OTA,lastminute.de,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+229,Online seyahat platformları (OTA),LastMinuteTuerkei.net,Türkiye last-minute,lastminutetuerkei.net,,,,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI: Impressum JS ile yükleniyor (404/boş)
+57,Online seyahat platformları (OTA),ltur,OTA,ltur.com,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+58,Online seyahat platformları (OTA),momondo,Meta,momondo.de,DK,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+546,Online seyahat platformları (OTA),Netto Reisen,Retail-Reise,netto-reisen.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+547,Online seyahat platformları (OTA),Norma Reisen,Retail-Reise,norma-reisen.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+384,Online seyahat platformları (OTA),Novasol,FeWo-Marktplatz,novasol.de,DK/DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+62,Online seyahat platformları (OTA),Plum Guide,FeWo,plumguide.com,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+65,Online seyahat platformları (OTA),reise.de,Portal,reise.de,,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+66,Online seyahat platformları (OTA),Reisebuero.de,Online-Reisebuero,reisebüro.de,DE,,Seyahat acenteleri,ASIL,ADAY,kısmen,,TEK-KAYNAK
+67,Online seyahat platformları (OTA),Reisedeals.com,Deal,reisedeals.com,,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,doğrulanamadı,,TEK-KAYNAK
+68,Online seyahat platformları (OTA),Reisen-suchen.de,Portal,reisen-suchen.de,,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+69,Online seyahat platformları (OTA),Reisen.de,Portal (ab in den urlaub),reisen.de,DE,,,ASIL,ADAY,kısmen,,Yat yok; Türkiye pauschal; ikinci kaynak sayfası arama özetinden
+472,Online seyahat platformları (OTA),Reiseportalvergleich,Meta/Test,reiseportalvergleich.de,,,Sosyal medya ve reklam platformları; Medya ve yayın kuruluşları,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+71,Online seyahat platformları (OTA),Reisepreisvergleich.de,Meta,reisepreisvergleich.de,DE,,,ASIL,ADAY,doğrulandı,,
+72,Online seyahat platformları (OTA),Reiseschein,Hotelgutschein,reiseschein.de,,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,doğrulanamadı,,TEK-KAYNAK
+242,Online seyahat platformları (OTA),Reisesuchmaschine,Karşılaştırma,reisesuchmaschine.com,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+73,Online seyahat platformları (OTA),Reisevergleich24,Meta,reisevergleich24.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+74,Online seyahat platformları (OTA),SchnellUrlaub,Karşılaştırma/OTA,schnellurlaub.de,,,,ASIL,ADAY,doğrulanamadı,,403 koruma; aşılmadı
+473,Online seyahat platformları (OTA),Secret Escapes,Deal/Club,secretescapes.com,,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,doğrulanamadı,,TEK-KAYNAK
+75,Online seyahat platformları (OTA),Servicepoint,OTA,servicepoint.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+76,Online seyahat platformları (OTA),Skyscanner,Meta,skyscanner.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+81,Online seyahat platformları (OTA),Topferien24,Portal,topferien24.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+82,Online seyahat platformları (OTA),Tourist-Online,Portal,tourist-online.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+83,Online seyahat platformları (OTA),Touristiklounge,Portal,touristiklounge.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+84,Online seyahat platformları (OTA),TourRadar,Touren-OTA,tourradar.de,AT,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+85,Online seyahat platformları (OTA),Traum-Ferienwohnungen,FeWo,traum-ferienwohnungen.de,DE,,,ASIL,ADAY,doğrulandı,,
+86,Online seyahat platformları (OTA),Travel-Dealz,Deal,travel-dealz.de,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,kısmen,,TEK-KAYNAK
+87,Online seyahat platformları (OTA),Travelantis,Online-Reisebuero,travelantis.de,DE,,Seyahat acenteleri,ASIL,ADAY,kısmen,,TEK-KAYNAK
+88,Online seyahat platformları (OTA),Travelgorilla,OTA,travelgorilla.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+89,Online seyahat platformları (OTA),Travelscout24,Meta,travelscout24.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+398,Online seyahat platformları (OTA),Trip Ferienhaus,FeWo-Marktplatz,trip-adultsonly.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+92,Online seyahat platformları (OTA),Trip Panda,Hotelgutschein,trip-panda.com,DE,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,kısmen,,TEK-KAYNAK
+93,Online seyahat platformları (OTA),Tripadvisor,Meta/Bewertung,tripadvisor.de,,,Medya ve yayın kuruluşları,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+94,Online seyahat platformları (OTA),Tschuess-und-weg,OTA/Affiliate,tschuess-und-weg.de,DE,,Sosyal medya ve reklam platformları; Alternatif pazarlama kanalları,ASIL,ADAY,kısmen,,TEK-KAYNAK; Türkiye/yat sayfası bakılmadı
+98,Online seyahat platformları (OTA),Twyler,Meta,twyler.de,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+99,Online seyahat platformları (OTA),Türkei-Experten (Minito GmbH),Frühbucher/Last-Minute-Portal Türkei,https://tuerkei-experten.de,DE,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+100,Online seyahat platformları (OTA),Türkei-Villaurlaub,Villen-Vermittler,https://tuerkeivillaurlaub.de,DE,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+101,Online seyahat platformları (OTA),Urlaub-Turkei.de,TR-Portal DE,urlaub-turkei.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+102,Online seyahat platformları (OTA),Urlaubsheld/Tripz,Deal,tripz.de,DE,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,doğrulandı,,
+103,Online seyahat platformları (OTA),Urlaubsknopf,Portal,urlaubsknopf.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+104,Online seyahat platformları (OTA),Urlaubstours,Deal,urlaubstours.de,,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,doğrulanamadı,,OKUNAMADI
+105,Online seyahat platformları (OTA),Vacasol,FeWo,vacasol.de,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+106,Online seyahat platformları (OTA),Viator,Touren-OTA,viator.com,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+110,Online seyahat platformları (OTA),Villanovo,FeWo,villanovo.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+401,Online seyahat platformları (OTA),Vrbo/FeWo-direkt,FeWo-Marktplatz,fewo-direkt.de,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+112,Online seyahat platformları (OTA),weg.de,OTA/Meta,weg.de,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+113,Online seyahat platformları (OTA),weg24,Deal,weg24.de,,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,doğrulanamadı,,TEK-KAYNAK
+403,Online seyahat platformları (OTA),Wimdu,FeWo-Marktplatz,wimdu.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+115,Online seyahat platformları (OTA),LastMinuteJa,Last-minute portal,lastminuteja.de,DE,,,ASIL,HAYIR,kısmen,,"Kişisel adres (özel kişi), satıcı değil"
+117,Tur operatörleri,1AVista Reisen,Rund-/Flusskreuzfahrtreisen,https://www.1avista.de,DE,,,ASIL,EVET,doğrulandı,,
+118,Tur operatörleri,5vorFlug (Marke Urlaubsguru GmbH),Last-Minute-Marke/Online-Veranstalter,https://www.5vorflug.de,DE,,Online seyahat platformları (OTA),ASIL,EVET,doğrulandı,V2:doğrulandı,
+119,Tur operatörleri,Aldiana,Clubreisen,https://www.aldiana.com,DE,,,ASIL,EVET,doğrulandı,,
+120,Tur operatörleri,"alltours (alltours, allsun, alltoura)",Pauschalreise-Großveranstalter,https://www.alltours.de,DE,,,ASIL,EVET,doğrulandı,,
+121,Tur operatörleri,alpinkreaktiv (Gudrun Queitsch),Wander-/Trekkingreisen für Frauen (Einzelunternehmerin),https://www.alpinkreaktiv.de,DE,,,ASIL,EVET,doğrulandı,,
+122,Tur operatörleri,"ANEX Tour (Marken ANEX, Öger Tours, Neckermann Reisen, Bucher Reisen)",Pauschalreise-Veranstalter (Türkei-Fokus),https://www.anextour.de,DE,,TR iştiraki/ortaklığı (k13 KISMEN),ASIL,EVET,doğrulandı,V2:doğrulandı,
+123,Tur operatörleri,Aquaventure Tauchreisen GmbH,Tauchreisen,https://aquaventure-tauchreisen.de,DE,,,ASIL,EVET,doğrulandı,,
+124,Tur operatörleri,ars vivendi golftravel GmbH,Golfreisen,https://ars-vivendi-golftravel.de,DE,,,ASIL,EVET,doğrulandı,,
+125,Tur operatörleri,AT Reisen GmbH,Aktiv-/Trekkingreisen,https://at-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+126,Tur operatörleri,Auf und Davon Reisen GmbH,Aktiv-/Wanderreisen-Veranstalter,https://auf-und-davon-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+127,Tur operatörleri,BeautyTravels24 (BT24),Medizintourismus Vermittler,https://beautytravels24.de,DE,,,tahmini (eski kategoriden),EVET,doğrulandı,,
+128,Tur operatörleri,Bentour Reisen,Türkei-Spezialveranstalter (Pauschal),https://www.bentour.de,CH,,,ASIL,EVET,doğrulandı,,
+129,Tur operatörleri,Berge & Meer,Rund-/Flug-/Busreisen/Kreuzfahrten (TUI-Gruppe? nicht geprüft),https://www.berge-meer.de,DE,,,ASIL,EVET,doğrulandı,,
+130,Tur operatörleri,Biblische Reisen GmbH,Bibel-/Pilger-/Studienreisen-Veranstalter,https://biblische-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+268,Tur operatörleri,Bizim Tur GmbH,Reiseveranstalter/Reisebüro (THY-Partner),https://bizimtur.de,DE,,Seyahat acenteleri,yalnız KISMEN,EVET,doğrulandı,,
+134,Tur operatörleri,Chamäleon Reisen,Rund-/Erlebnisreisen,https://www.chamaeleon-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+135,Tur operatörleri,Coral Travel / FERIEN Touristik,Pauschalreise-Veranstalter (Türkei/Ägypten),https://coraltravel.de,DE,,Yat kiralama ve charter firmaları,ASIL,EVET,doğrulandı,,
+136,Tur operatörleri,DAV Summit Club GmbH,Berg-/Wanderreisen-Veranstalter (Alpenverein),https://www.dav-summit-club.de,DE,,,ASIL,EVET,doğrulandı,,
+137,Tur operatörleri,"DERTOUR (DER Touristik: DERTOUR, ITS, Jahn Reisen, Meiers Weltreisen, Travelix, ADAC Reisen-Partner)",Pauschal-/Fernreise-Großveranstalter,https://www.dertour.de,DE,,,ASIL,EVET,doğrulandı,V2:doğrulandı,
+138,Tur operatörleri,DIAMIR Erlebnisreisen,Erlebnis-/Kleingruppenreisen,https://www.diamir.de,DE,,,ASIL,EVET,doğrulandı,,
+139,Tur operatörleri,Eberhardt Travel,Bus-/Flug-/Wanderreisen,https://www.eberhardt-travel.de,DE,,,ASIL,EVET,DÜZELTME,V3:DÜZELTME,KURUM-BEYANI
+140,Tur operatörleri,ECC-Studienreisen,Gruppen-/Studienreisen,https://ecc-studienreisen.de,DE,,,ASIL,EVET,doğrulandı,,
+141,Tur operatörleri,ECCO Reisen,Pauschalreise-/Last-Minute-Veranstalter,https://ecco-reisen.de,DE,,,tahmini (eski kategoriden),EVET,doğrulandı,,
+142,Tur operatörleri,Elementar Reisen (Petra Summer),Yoga-/Frauen-/Wanderreisen,https://elementar-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+143,Tur operatörleri,For Family Reisen GmbH,Familienreisen,https://familien-reisen.com,DE,,,ASIL,EVET,doğrulandı,,
+144,Tur operatörleri,FRIdA Frauenreisen (Elke Heinemann),Frauenreisen,https://frida-frauenreisen.de,DE,,,ASIL,EVET,doğrulandı,,
+145,Tur operatörleri,Gebeco,"Studien-/Rundreisen (TUI-Gruppe lt. Marktkenntnis, nicht belegt)",https://www.gebeco.de,DE,,,ASIL,EVET,doğrulandı,,
+146,Tur operatörleri,GO EAST Reisen GmbH,Osteuropa/Asien-Spezialveranstalter,https://go-east.de,DE,,,ASIL,EVET,doğrulandı,,
+147,Tur operatörleri,GOLF GLOBE Travel GmbH,Golfreisen,https://golfglobe.com,DE,,,ASIL,EVET,doğrulandı,,
+270,Tur operatörleri,Hami Tours GmbH,Reisebüro/Veranstalter (türkisch),https://hamitur.com,DE,,Seyahat acenteleri,yalnız KISMEN,EVET,doğrulandı,,
+149,Tur operatörleri,Hauser Exkursionen,Studien-/Aktivreisen,https://www.hauser-exkursionen.de,DE,,,ASIL,EVET,doğrulandı,,
+150,Tur operatörleri,Hirsch Reisen GmbH,Kultur-/Studienreisen,https://hirschreisen.de,DE,,,ASIL,EVET,doğrulandı,,
+152,Tur operatörleri,IBE Travel (Eda Karaatli-Rentsch),Küçük Reiseveranstalter (Kulturreisen/Mountainbike Türkei),https://ibe-travel.de,DE,,,ASIL,EVET,doğrulandı,,
+153,Tur operatörleri,IBE Travel (Inh. Eda Karaatli-Rentsch),Individual-/Kultur-/MTB-Reisen Türkei,https://ibe-travel.com,DE,,,ASIL,EVET,doğrulandı,,
+154,Tur operatörleri,Ikarus Tours,Rundreisen/Aktivreisen,https://www.ikarus.com,DE,,,ASIL,EVET,doğrulandı,,
+155,Tur operatörleri,INTERCONTACT Gesellschaft für Studien- und Begegnungsreisen mbH,Gruppenreisen-Veranstalter (Studien-/Begegnungsreisen),https://www.ic-gruppenreisen.de,DE,,,ASIL,EVET,doğrulandı,,
+156,Tur operatörleri,Lernidee Erlebnisreisen,Erlebnis-/Bildungsreisen,https://www.lernidee.de,DE,,,ASIL,EVET,doğrulandı,,
+524,Tur operatörleri,Lidl Reisen,Retail-Reise,lidl-reisen.de,DE,,Online seyahat platformları (OTA),yalnız KISMEN,EVET,doğrulandı,V2:doğrulandı,
+157,Tur operatörleri,Lion Tours Sabine Stegmann GmbH,Rundreisen/Kreuzfahrten (Spezialist),https://lion-tours.de,DE,,,ASIL,EVET,doğrulandı,,
+158,Tur operatörleri,Marco Polo Reisen,Studien-/Rundreisen,https://www.marco-polo-reisen.com,DE,,,ASIL,EVET,doğrulandı,,
+159,Tur operatörleri,Matrix Reisen GmbH (Matrix Golfreisen),Golfreisen,https://matrixgolfreisen.de,DE,,,ASIL,EVET,doğrulandı,,
+160,Tur operatörleri,Mediterrana Tours (Inh. Michael Herrmann),Wanderreisen/Kulturreisen Mittelmeer,https://mediterranatours.de,DE,,,ASIL,EVET,doğrulandı,,
+161,Tur operatörleri,Mulligan Tours M&W Reisen GmbH,Golfreisen-Veranstalter,https://mulligantours.de,DE,,,ASIL,EVET,doğrulandı,,
+12,Tur operatörleri,Neckermann Reisen,Reiseveranstalter/OTA,neckermann-reisen.de,DE,,Online seyahat platformları (OTA),ASIL,EVET,doğrulandı,V2:doğrulandı,
+162,Tur operatörleri,NEUE WEGE Seminare & Reisen GmbH,Yoga-/Seminarreisen,https://neuewege.com,DE,,,ASIL,EVET,doğrulandı,,
+163,Tur operatörleri,Phoenix Reisen,Kreuzfahrt-/Flugreisen,https://www.phoenixreisen.com,DE,,Yat kiralama ve charter firmaları,ASIL,EVET,doğrulandı,V3:doğrulandı,TEK-KAYNAK
+277,Tur operatörleri,reiselinie.de touristik GmbH,Reisebüro/Veranstalter (Familienreisen Türkei),https://reiselinie.de,DE,,Seyahat acenteleri,yalnız KISMEN,EVET,doğrulandı,,
+164,Tur operatörleri,Robinson Club,Clubreisen,https://www.robinson.com,DE,,,ASIL,EVET,doğrulandı,,
+165,Tur operatörleri,Rotel Tours,Busreisen (Rollendes Hotel),https://www.rotel.de,DE,,,ASIL,EVET,doğrulandı,,
+166,Tur operatörleri,Schauinsland-Reisen (schauinsland-reisen),Pauschalreise-Großveranstalter,https://www.schauinsland-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+167,Tur operatörleri,schulz aktiv reisen,Aktiv-/Wanderreisen-Veranstalter,https://schulz-aktiv-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+168,Tur operatörleri,Schuy Exclusiv Reisen GmbH & Co. KG,Radreisen,https://schuy-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+169,Tur operatörleri,SKR Reisen,Studien-/Gruppenreisen,https://www.skr.de,DE,,,tahmini (eski kategoriden),EVET,doğrulandı,,
+170,Tur operatörleri,STERN TOURS,Kultur-/Rundreisen (Türkei-Spezialist),https://www.sterntours.de,DE,,,ASIL,EVET,doğrulandı,,
+171,Tur operatörleri,Studiosus,Studienreisen,https://www.studiosus.com,DE,,,ASIL,EVET,doğrulandı,V3:doğrulandı,TEK-KAYNAK
+19,Tur operatörleri,SunExpress Holidays,Pauschalreise-Plattform (Airline-Tochter),https://holidays.sunexpress.com,DE,,Online seyahat platformları (OTA); TR iştiraki/ortaklığı (k13 KISMEN),yalnız KISMEN,EVET,doğrulandı,,
+172,Tur operatörleri,Surf & Action Company Touristik GmbH (kitereisen.com),Kite-/Surfreisen,https://kitereisen.com,DE,,,ASIL,EVET,doğrulandı,,
+173,Tur operatörleri,SWING TOURS Golfreisen (Arabella Reisen und Touristik GmbH),Golfreisen,https://www.swingtours-golfreisen.de,DE,,,ASIL,EVET,doğrulandı,V3:doğrulandı,TEK-KAYNAK
+534,Tur operatörleri,Tchibo Reisen,Retail-Reise,tchibo.de,DE,,Online seyahat platformları (OTA),yalnız KISMEN,EVET,DÜZELTME,V2:DÜZELTME,
+174,Tur operatörleri,TEMA Golf (PAVILLON 6A GmbH),Golfreisen,https://tema.golf,DE,,,ASIL,EVET,doğrulandı,,
+175,Tur operatörleri,terranova Zimmermann Touristik KG,Radreisen-Veranstalter,https://www.terranova-touristik.de,DE,,,ASIL,EVET,doğrulandı,,
+176,Tur operatörleri,Tinta Tours Erlebnisreisen (erlebnisrundreisen.de),Studien-/Rundreisen,https://erlebnisrundreisen.de,DE,,,ASIL,EVET,doğrulandı,,
+177,Tur operatörleri,traveljunkies GmbH,Frauenreisen,https://traveljunkies.tours,DE,,,ASIL,EVET,doğrulandı,,
+178,Tur operatörleri,Trendtours,Bus-/Rundreise-/Pauschalveranstalter,https://www.trendtours.de,DE,,,ASIL,EVET,doğrulandı,,
+537,Tur operatörleri,"TUI Deutschland (TUI, 1-2-Fly, airtours, TUI Blue, TUI Magic Life, Robinson-Vertrieb)",Pauschalreise-Großveranstalter,https://www.tui.com,DE,,,ASIL,EVET,doğrulandı,,
+179,Tur operatörleri,We-Flytour,Pauschalreise-Veranstalter (Türkei-Neueinsteiger 2023),https://we-flytour.com,DE,,,ASIL,EVET,doğrulandı,,
+180,Tur operatörleri,WEINRADEL – Reisen per Rad,Radreisen-Veranstalter,https://weinradel.de,DE,,,ASIL,EVET,doğrulandı,,
+181,Tur operatörleri,Wikinger Reisen,Wanderreisen,https://www.wikinger-reisen.de,DE,,,tahmini (eski kategoriden),EVET,doğrulandı,V3:doğrulandı,TEK-KAYNAK
+182,Tur operatörleri,Windrose Finest Travel,Fernreisen/Luxus,https://windrose.de,DE,,,tahmini (eski kategoriden),EVET,doğrulandı,,
+183,Tur operatörleri,WomenFairTravel GmbH,Frauenreisen,https://womenfairtravel.com,DE,,,ASIL,EVET,doğrulandı,,
+184,Tur operatörleri,World of Mountains GmbH,Wander-/Trekkingreisen-Veranstalter,https://www.world-of-mountains.de,DE,,,ASIL,EVET,doğrulandı,,
+185,Tur operatörleri,ÖGER TOURS (Marke der ANEX Tour GmbH),Türkei-Spezialveranstalter (Pauschal),https://oeger.de,DE,,,ASIL,EVET,doğrulandı,V1:doğrulandı,
+186,Tur operatörleri,albatours Reisen GmbH,Klassenfahrten/Gruppenreisen (Türkei Klassenfahrt),https://albatours.de,DE,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+187,Tur operatörleri,Albrecht Golf Travel (1golf.eu),Golfreisen Belek,https://www.1golf.eu,bilinmiyor,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+539,Tur operatörleri,ALDI Reisen,Retail-Reise,aldireisen.com,,,Online seyahat platformları (OTA),yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+188,Tur operatörleri,Ameropa-Reisen,Bus-/Flugreisen (Bahn-Tochter),https://www.ameropa.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+189,Tur operatörleri,ASI Reisen,Wander-/Rundreisen,https://www.asi-reisen.de,AT,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+190,Tur operatörleri,ATT Touristik GmbH,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+191,Tur operatörleri,AurumTours (Check24-Veranstalter),Pauschalreise-Veranstalter (Check24),https://www.aurumtours.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+192,Tur operatörleri,B&T Touristik,Gruppen-/Busreisen,https://www.bt-touristik.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+193,Tur operatörleri,Bayerisches Pilgerbüro Studienreisen GmbH / gGmbH,Pilger-/Studienreisen-Veranstalter,https://www.pilgerreisen.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+194,Tur operatörleri,Best of Caucasus / Kaukasus entdecken (GR Travel Group),"Reiseveranstalter (Kaukasus + Türkei/Iran), Merkez belirsiz",https://www.kaukasusentdecken.de,belirsiz,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+196,Tur operatörleri,Bilyana Golf (Belek-Golfreisen),Kandidat (nur Listenfund),,?,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+197,Tur operatörleri,Bilyana Golf Holidays,"Golfreisen Belek (Direktveranstalter, DRSF)",https://bilyanagolf.de,bilinmiyor,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+585,Tur operatörleri,Birgezi (Midyat/Bochum),Türkei-Rundreisen (Südostanatolien),https://birgezi.de,TR,,TR iştiraki/ortaklığı (k13 KISMEN),ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+199,Tur operatörleri,Blue Rides Ocean Adventures,Tauchsafaris,bluerides.com,,,,ASIL,ADAY,doğrulanamadı,,Tüzel kişi bilgisi çıkarılamadı
+200,Tur operatörleri,Chili Reisen,Asien/Orient-Spezialveranstalter,https://chili-reisen.de,DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+467,Tur operatörleri,Club Med Deutschland,Clubreisen (Veranstalter),https://www.clubmed.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+201,Tur operatörleri,D. A. Ferntouristik,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+202,Tur operatörleri,dein-golfurlaub.de (Fasten Your Seatbelts e.K.),Golfreisen/Gruppenreisen,https://dein-golfurlaub.de,DE,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+203,Tur operatörleri,Demed Reisen,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+204,Tur operatörleri,Dimsum Reisen,Familien-/Rundreisen,https://dimsumreisen.de,DE,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+205,Tur operatörleri,Dr. Augustin Studienreisen,Studienreisen,https://www.dr-augustin.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+206,Tur operatörleri,Engel Reisen,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+207,Tur operatörleri,ETI Express Travel International (ETI),Pauschalreise-Veranstalter (Türkei-Hotelprogramm),https://www.eti.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+208,Tur operatörleri,FairAway Travel GmbH,Individual-/Familienreisen,https://fairaway.de,DE,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+209,Tur operatörleri,Falk Travel,Pauschalreise/Last-Minute (Schweiz),https://falk.travel,CH,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+210,Tur operatörleri,FIT Reisen,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+211,Tur operatörleri,For You Travel,Pauschalreise-Veranstalter (Türkei-nahe),https://www.foryou.travel,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+212,Tur operatörleri,Foxtours,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+213,Tur operatörleri,"Frauenreisen-Weltweit (Vivamundo Reisen, Michaele Schiffer)",Frauenreisen,https://frauenreisen-weltweit.com,DE,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+214,Tur operatörleri,Glauch Reisen (Glauch Touristik GmbH),Busreisen/Veranstalter,https://www.glauch-reisen.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+215,Tur operatörleri,Glauch/ITT/JT/W-Travel/TSS/Schürmann/BG Tours/ID Riva/OFT/Terra/TROPO/H&H/Attika (Kleinveranstalter),Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+216,Tur operatörleri,Golf & More,Golfreisen Belek,https://golfandmore.com,bilinmiyor,,,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+217,Tur operatörleri,GTI Travel,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+218,Tur operatörleri,H & H Reisen Volker Haas KG,Busreisen,https://www.huh-reisen.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+219,Tur operatörleri,Hermes Touristik,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+220,Tur operatörleri,Highländer Reisen GmbH,Kleingruppen-Wanderreisen-Veranstalter,https://www.highlaender-reisen.de,DE,,,ASIL,ADAY,kısmen,,OKUNAMADI
+221,Tur operatörleri,IBK Kulturtours (drp Kulturtours),Kulturreisen,https://www.drp-kulturtours.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+222,Tur operatörleri,ijo-reisen,Orient-/Kleingruppenreisen,https://www.ijo-reisen.de,DE,,Yat kiralama ve charter firmaları,ASIL,ADAY,kısmen,,OKUNAMADI
+223,Tur operatörleri,Intakt-Reisen GmbH & Co. KG,Aktiv-/Wanderreisen-Veranstalter,https://www.intakt-reisen.de,DE,,,ASIL,ADAY,kısmen,,OKUNAMADI
+470,Tur operatörleri,Intersailclub (Yoga-Gulet),Yoga-Segelreisen,https://www.intersailclub.com,?,,Yat kiralama ve charter firmaları,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+225,Tur operatörleri,Jahn Reisen,Kandidat (nur Listenfund),,?,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+227,Tur operatörleri,Karawane Reisen,Studien-/Rundreisen,https://www.karawane.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+228,Tur operatörleri,KB-Reisen GmbH,Klassenfahrten-/Pilgerreisen-Veranstalter,https://www.kb-reisen.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+231,Tur operatörleri,Maximum Touristik GmbH (Maximum Golfreisen),Golfreisen-Veranstalter,https://www.maximumgolf.de,DE,,,ASIL,ADAY,kısmen,,OKUNAMADI
+232,Tur operatörleri,mediTUR - Agentur für Medizintourismus,Medizintourismus-Vermittler,https://medi-tur.de,DE,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+233,Tur operatörleri,MedLuxLife (Inh. Anna Sacilanates),Medizintourismus/Haartransplantation,https://medluxlife.de,DE,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+235,Tur operatörleri,Mondial Reisen,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+236,Tur operatörleri,Nautilus Tauchreisen,Tauchreisen,nautilus-tauchreisen.de,DE,,,ASIL,ADAY,kısmen,,ÇELİŞKİ: sicil no uyuşmuyor
+237,Tur operatörleri,Nazar,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+238,Tur operatörleri,Oktogon Travel (biblische Reisen Türkei),Kandidat (nur Listenfund),,?,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+548,Tur operatörleri,OLIMAR Reisen,Veranstalter/Vertrieb Rundreisen,https://www.olimar.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+443,Tur operatörleri,Passion Reisen (Reisen mit PASSION!),"Biblische/Kulturreisen, Yacht & Segeln",https://www.passion-reisen.eu,DE,,Yat kiralama ve charter firmaları,ASIL,ADAY,kısmen,,TEK-KAYNAK
+239,Tur operatörleri,Reisekultouren GmbH (Dr. Birgit Bornemeier),Individualreisen-Veranstalter,https://www.reisekultouren.de,DE,,,ASIL,ADAY,kısmen,,OKUNAMADI
+240,Tur operatörleri,Reisen mit PASSION! (Berufsbekleidung & Outdoor Reisen UG),Bibel-/Gemeindereisen-Veranstalter Türkei,https://passion-reisen.de,DE,,Yat kiralama ve charter firmaları,ASIL,ADAY,kısmen,,TEK-KAYNAK
+241,Tur operatörleri,REISEN MIT SINNEN (Pardon/Heider Touristik GmbH),Veranstalter Spezialreisen,https://www.reisenmitsinnen.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+244,Tur operatörleri,Royal Holidays,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+245,Tur operatörleri,SERVICEREISEN (Gruppenreisen Türkei),Kandidat (nur Listenfund),,?,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+246,Tur operatörleri,Spica Travel,Pauschalreise-Veranstalter (Mittelmeer; Neuling 08/2023),https://spicatravel.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+247,Tur operatörleri,Stern/Weitere Türkei-Spezialisten: Kreutzer & Schmidt (kreutzer.reisen),Reiseveranstalter (GbR),https://www.kreutzer.reisen,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+248,Tur operatörleri,SunTrips,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+249,Tur operatörleri,Tauchreisen Weltweit und Meer,Tauchreisen,tauchreisen-weltweit.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+251,Tur operatörleri,Troll Tours,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+97,Tur operatörleri,Turkish Sun (Marke AnkerWeitblick Gruppe),Türkei-Vermittler/Pauschalreise-Portal,https://turkishsun.de,DE,,Seyahat acenteleri; Online seyahat platformları (OTA),yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+111,Tur operatörleri,vtours (Reiseportal),Reiseportal/virtueller Veranstalter,https://www.vtours.com,DE,,Online seyahat platformları (OTA),ASIL,ADAY,doğrulandı,,
+252,Tur operatörleri,WeRoad,Gruppenreise-Plattform,weroad.de,,,Online seyahat platformları (OTA),ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+253,Tur operatörleri,West Travel,Kandidat (nur Listenfund),,?,,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+254,Tur operatörleri,Wolters Rundreisen,Rundreisen,https://www.wolters-rundreisen.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+114,Tur operatörleri,XPUR,Pauschalreise-/Last-Minute-Portal,https://www.xpur-reisen.de,DE,,Online seyahat platformları (OTA),yalnız KISMEN,ADAY,doğrulandı,,
+256,Tur operatörleri,Bavaria Fernreisen,Fernreisen (Asien),https://www.bavaria-fernreisen.de,DE,,,tahmini (eski kategoriden),HAYIR,doğrulandı,,
+258,Tur operatörleri,Bucher Reisen (Marke ANEX Tour),Marke/Pauschalreise,https://www.bucher-reisen.de,DE,,,ASIL,HAYIR,doğrulandı,,
+259,Tur operatörleri,"FTI Touristik (FTI, BigXtra, Allegro)",Pauschalreise-Großveranstalter (INSOLVENT 06/2024),https://www.fti.de,DE,,,ASIL,HAYIR,kısmen,,KURUM-BEYANI
+260,Tur operatörleri,ITS Reisen (Marke DERTOUR),Marke/Pauschalreise,https://www.its.de,DE,,,ASIL,HAYIR,doğrulandı,,
+261,Tur operatörleri,Meiers Weltreisen (Marke DERTOUR),Marke/Fernreise,https://www.meiers-weltreisen.de,DE,,,ASIL,HAYIR,kısmen,,OKUNAMADI
+262,Tur operatörleri,Plantours (Atlantis Reisen GmbH),Kreuzfahrt-Veranstalter,https://www.plantours-kreuzfahrt.de,DE,,,ASIL,HAYIR,doğrulandı,,
+510,Tur operatörleri,TUI Magic Life,Clubreisen (Marke),https://www.magiclife.com,DE,,,yalnız KISMEN,HAYIR,doğrulandı,,
+263,Tur operatörleri,Türkei einmal anders (Brigitte Krickl Reisen GmbH),"TR dışı (bu kümenin dışı, Almanya/diğer hedef listesine aktarılmalı)",https://www.tuerkei-einmal-anders.de/,DE,,Yat kiralama ve charter firmaları,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+264,Seyahat acenteleri,Altinsoy Reisen (Efes-Reisen),Reisebüro (türkisch),https://altinsoy-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+265,Seyahat acenteleri,aroHa Reisen (Seval Coskun),Reisebüro (türkisch),https://arohareisen.de,DE,,,ASIL,EVET,doğrulandı,,
+266,Seyahat acenteleri,ASLAN Reisen (Inh. Veli Aslan),Reisebüro 'Der Türkeispezialist',https://aslan-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+267,Seyahat acenteleri,ATR Reisen GmbH,Reisebüro (türkisch),https://atr-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+269,Seyahat acenteleri,Feri Tours,Reisebüro (türkisch),https://feritours.de,DE,,,ASIL,EVET,doğrulandı,,
+148,Seyahat acenteleri,GÖZDE Tour GmbH,Türkei-Spezialist / Reisevermittler,https://goezde-tour.de,DE,,Tur operatörleri,ASIL,EVET,doğrulandı,,
+271,Seyahat acenteleri,Istanbul Touristik (Melike Odabasi),"Reisebüro (türkisch, onlineweg-Partner)",https://istanbul-touristik.de,DE,,,ASIL,EVET,doğrulandı,,
+272,Seyahat acenteleri,Keserci Reisevermittlung GmbH,Reisebüro (türkisch),https://kesercireisen.de,DE,,,tahmini (eski kategoriden),EVET,doğrulandı,,
+273,Seyahat acenteleri,MR Reisen Touristik GmbH,Reisebüro (türkisch),https://mr-reisen.com,DE,,,ASIL,EVET,doğrulandı,,
+274,Seyahat acenteleri,Pera Reisen (Bünyami Köksoy),Reisebüro (türkisch),https://pera-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+275,Seyahat acenteleri,Promo Travel (Promo Dienstleistung GmbH),Reisebüro am Flughafen Düsseldorf,https://promo-travel.de,DE,,,ASIL,EVET,doğrulandı,,
+276,Seyahat acenteleri,Reisebüro Arkadasch (Inh. Aziz Eryeri),Reisebüro (türkisch),https://arkadasch-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+278,Seyahat acenteleri,Siamar Reisen GmbH,Reisebüro (Türkei-Seite),https://siamar.de,DE,,,ASIL,EVET,doğrulandı,,
+279,Seyahat acenteleri,Travel Point Flugvermittlungs GmbH,Reisebüro Türkei-Pauschal,https://travelpoint.de,DE,,,tahmini (eski kategoriden),EVET,doğrulandı,,
+280,Seyahat acenteleri,Ulus Tours (Inh. Fatih Saridogan),Reisebüro 'Experte für Traumreisen in die Türkei',https://ulus-tours.de,DE,,,ASIL,EVET,doğrulandı,,
+281,Seyahat acenteleri,Uslubas Reisen GmbH,yerel Türk kökenli Reisebüro,https://uslubas-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+282,Seyahat acenteleri,Yildirim Reisen (Ali Ihsan Yildirim),Reisebüro (türkisch),https://yildirim-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+283,Seyahat acenteleri,Yonca Tours (Inh. Melike Erden),Reisebüro (türkisch),https://yonca-tours.de,DE,,,ASIL,EVET,doğrulandı,,
+284,Seyahat acenteleri,Öntur Reisen (Inh. Mesut Yatci),Reisebüro (türkisch),https://oentur.de,DE,,,ASIL,EVET,doğrulandı,,
+285,Seyahat acenteleri,Özbek Reisen (Inh. Baki Emir Özbek),Reisebüro (türkisch),https://ozbekreisen.de,DE,,,ASIL,EVET,doğrulandı,,
+286,Seyahat acenteleri,Ünlü Reisen (Kenan Ünlü),Reisebüro (türkisch),https://uenlue-reisen.de,DE,,,ASIL,EVET,doğrulandı,,
+287,Seyahat acenteleri,Akmandor Reisen (Inh. Müberra Akmandor),Lokales Reisebüro (Köln),https://www.akmandor.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+288,Seyahat acenteleri,Aktur Reisen (Ahmet Findik),Reisebüro (türkisch),https://aktur.de,DE,,,ASIL,ADAY,kısmen,,ZAYIF-İKİNCİ-KAYNAK
+289,Seyahat acenteleri,Altay Reisen,Reisebuero,altayreisen.ch,CH,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+290,Seyahat acenteleri,Altintop Reisen (Yusuf Altintop),Reisebüro (türkisch),https://altintopreisen24.de,DE,,,ASIL,ADAY,kısmen,,ZAYIF-İKİNCİ-KAYNAK
+291,Seyahat acenteleri,Ankara Reisen,Reisebüro/IATA-Agentur (türkisch),https://ankara-reisen.de,DE,,,ASIL,ADAY,kısmen,,KISMEN-ÇELİŞKİ
+292,Seyahat acenteleri,ASLAN Reisen,Türkei-Reisebüro/Spezialist (Einzelunternehmen),https://aslanreisen.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+293,Seyahat acenteleri,Asya Tour,yerel Türk kökenli Reisebüro,http://www.asyatour.de,DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+294,Seyahat acenteleri,Avrupa.ch (Türkei-Reisen),reisebüro/Türkei-Spezialist,https://avrupa.ch,CH,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+295,Seyahat acenteleri,Cetin Reisebüro,yerel Türk kökenli Reisebüro,http://cetintravel.de,DE,,,ASIL,ADAY,kısmen,,OKUNAMADI
+297,Seyahat acenteleri,Göktur Reisen,yerel Türk kökenli Reisebüro,http://goktur-reisen.de,DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+224,Seyahat acenteleri,iten Travel / Güclü Reisen (Hamburg),Kandidat (nur Listenfund),,?,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+299,Seyahat acenteleri,Karaca Holiday,yerel Türk kökenli Reisebüro,https://karacaholiday.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+300,Seyahat acenteleri,KAYA REISEN Touristik GmbH,Reisebüro (türkisch),https://kayareisen.de,DE,,,ASIL,ADAY,kısmen,,KISMEN-ÇELİŞKİ
+301,Seyahat acenteleri,Keba Reisen GmbH,Reisebüro (türkisch),https://kebareisen.de,DE,,,ASIL,ADAY,kısmen,,ZAYIF-İKİNCİ-KAYNAK
+302,Seyahat acenteleri,Mar-Tur Reisen GmbH,yerel Türk kökenli Reisebüro,https://mar-tur.de,DE,,,ASIL,ADAY,kısmen,,SAYI-YOK
+303,Seyahat acenteleri,Pascha Reisen,yerel Türk kökenli Reisebüro,http://www.paschareisen.de,DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+304,Seyahat acenteleri,Reisebüro Safak,yerel Türk kökenli Reisebüro,http://www.safakreisen.de,DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+305,Seyahat acenteleri,Reisebüro Yigit,yerel Türk kökenli Reisebüro,http://www.reisebuero-yigit.de,DE,,,ASIL,ADAY,kısmen,,KURUM-BEYANI
+306,Seyahat acenteleri,Saylan Reisen (Inh. Emrah Saylan),Reisebüro (türkisch),https://saylan-reisen.de,DE,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+307,Seyahat acenteleri,T.I.G Flugreisen GmbH – Reisecenter (T.I.G. Reisecenter),Lokales Reisebüro (türkischstämmig),https://tigreisen.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+308,Seyahat acenteleri,Turkish Tours,TR-Reisebuero,turkishtours.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+309,Seyahat acenteleri,Yildirim Flugreisen,yerel Türk kökenli Reisebüro,https://yildirim-flugreisen.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+255,Seyahat acenteleri,Yildirim Reisen,Kandidat (nur Listenfund),,?,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+310,Seyahat acenteleri,Ülkem Tours (Ülkem Reisebüro),yerel Türk kökenli Reisebüro,https://www.uelkemtours.de,DE,,,ASIL,ADAY,kısmen,,OKUNAMADI
+311,Seyahat acenteleri,Akram Travel (BSS Akram Reisebüro GmbH),Reisebüro (Fars/Afgan odaklı),https://akramtravel.de,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+312,Seyahat acenteleri,Kuzey Touristik,"Türk kökenli Reisebüro (Geschäftsführer Taner Gül, Emre Bayrak)",https://www.kuzey-touristik.com,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+313,Yat kiralama ve charter firmaları,1a Yachtcharter,charter acentesi/broker,https://www.1a-yachtcharter.de,DE,,,ASIL,EVET,DÜZELTME,V3:DÜZELTME,
+314,Yat kiralama ve charter firmaları,Argos Yachtcharter & Touristik GmbH,Yachtcharter-Agentur,https://argos-yachtcharter.de,DE,,,ASIL,EVET,doğrulandı,V3:doğrulandı,
+417,Yat kiralama ve charter firmaları,Barbera Yachting,Yachtcharter/Törns,https://www.barbera-yachting.de,DE,,,ASIL,EVET,doğrulandı,,
+315,Yat kiralama ve charter firmaları,Bavaria Yacht Broker GmbH,Yachtcharter-Agentur,https://bavaria-yachtbroker.de,DE,,,ASIL,EVET,doğrulandı,,
+316,Yat kiralama ve charter firmaları,Best Choice Yachting,charter operatörü/broker,https://bestchoiceyachting.com,DE,,,ASIL,EVET,doğrulandı,V3:doğrulandı,
+317,Yat kiralama ve charter firmaları,Blu Charter,charter acentesi,https://www.blucharter.de,DE,,,ASIL,EVET,doğrulandı,V3:doğrulandı,
+418,Yat kiralama ve charter firmaları,Bulut Yachting UG (haftungsbeschränkt),Yacht-/Gulet-Charter,https://bulut-yachting.com,DE,,,ASIL,EVET,doğrulandı,,
+320,Yat kiralama ve charter firmaları,CHARTER-POOL Marine Services,Yachtcharteragentur (Flottillen Yildiz Yachting),https://www.charter-pool.de,DE,,,ASIL,EVET,doğrulandı,,
+324,Yat kiralama ve charter firmaları,GMM Yachting,Yachtcharter Türkei/Griechenland,gmm-yachting.com,DE,,TR iştiraki/ortaklığı (k13 KISMEN),ASIL,EVET,doğrulandı,,
+419,Yat kiralama ve charter firmaları,ivent sailing,Reiseveranstalter Segelreisen,https://www.ivent-sailing.com,DE,,Tur operatörleri,ASIL,EVET,doğrulandı,,
+420,Yat kiralama ve charter firmaları,Kaya Lodge Touristik,Reiseveranstalter Segelreisen,https://www.kayalodge.de,DE,,Denizcilik kulüpleri ve yelken okulları; Tur operatörleri,ASIL,EVET,doğrulandı,,
+421,Yat kiralama ve charter firmaları,Koclar Travel Reisen & Yachting (Petra Koc),"Küçük Veranstalter: Blaue Reise Türkei/Griechenland, Rundreisen",https://koclar-reisen-yachting.de,DE,,Tur operatörleri,ASIL (çakışma çözüldü),EVET,doğrulandı,,
+325,Yat kiralama ve charter firmaları,Master Yachting,Online yat kiralama (Sailogy Group parçası),master-yachting.de,DE,,Yat kiralama pazaryerleri,ASIL,EVET,doğrulandı,,
+457,Yat kiralama ve charter firmaları,Nautic Alliance (Nautic Alliance Holding GmbH; Pitter Yachting-Gruppe),Yachtcharter-Gruppe (Kategori: ticari; okul DEĞİL),https://nauticalliance.com,AT,,,ASIL,EVET,doğrulandı,,
+326,Yat kiralama ve charter firmaları,Pinkuin Yachtcharter,Yachtcharter-Agentur,pinkuin.com,DE,,,ASIL,EVET,doğrulandı,,
+327,Yat kiralama ve charter firmaları,"SAILpoint Yachtcharter, Segeln & Reisen e.K.",Yachtcharter-Agentur,https://sailpoint.org,DE,,,ASIL,EVET,doğrulandı,V3:doğrulandı,
+422,Yat kiralama ve charter firmaları,sailwithus,"Reiseveranstalter Segeltörns (Mitsegeln, junge Leute)",https://sailwithus.de,DE,,Denizcilik kulüpleri ve yelken okulları; Tur operatörleri,ASIL,EVET,doğrulandı,,
+423,Yat kiralama ve charter firmaları,Travelplanet GmbH (blauereise.info),Reiseveranstalter/Yachtcharter,https://blauereise.info,DE,,Tur operatörleri,ASIL,EVET,doğrulandı,,
+331,Yat kiralama ve charter firmaları,yachtmieten.one (CXMXO),Yachtcharter-Vermittler,https://www.yachtmieten.one,DE,,,ASIL,EVET,doğrulandı,,
+333,Yat kiralama ve charter firmaları,Achterspring / Yachtcharter-Connection,charter acentesi (tek kişi),https://www.achterspring.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+334,Yat kiralama ve charter firmaları,Adriacharter e.K.,charter-broker (Segelreisen weltweit),https://adriacharter.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+424,Yat kiralama ve charter firmaları,AIRMARIN (Air Marin),Charter/Veranstalter,https://www.airmarin-gmbh.eu,DE,,,yalnız KISMEN,ADAY,kısmen,,SAYI-YOK
+425,Yat kiralama ve charter firmaları,Bluebird Yachting,Yat charter (show katılımcısı),https://www.bluebirdyachting.com,IT (yalnız Charter Show listesi; tüzel merkez ikinci kaynakla DOĞRULANMADI),,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+426,Yat kiralama ve charter firmaları,Bootsprofis (Planet 7 Seas),Segelreisen/Flottille,https://www.bootsprofis.tv,DE,,Tur operatörleri,ASIL,ADAY,kısmen,,OKUNAMADI
+427,Yat kiralama ve charter firmaları,Charter and Sail,Yachtcharter/Mitsegeln,https://www.charter-and-sail.de,DE,,Denizcilik kulüpleri ve yelken okulları; Tur operatörleri,ASIL,ADAY,kısmen,,SAYI-YOK
+428,Yat kiralama ve charter firmaları,Charter Transparenz,charter karşılaştırma/danışmanlık,https://www.chartertransparenz.de,DE,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+352,Yat kiralama ve charter firmaları,Charterangebote.de (Brabetz Yachting),charter acentesi,https://www.charterangebote.de,DE,,,ASIL,ADAY,kısmen,,KURUM-BEYANI
+354,Yat kiralama ve charter firmaları,Charterwelt KH+P GmbH (charterwelt.de),Yachtcharter-Vermittler mit Service für Reiseagenturen,https://www.charterwelt.de,DE,,Firmalar arası iş platformları (B2B),ASIL,ADAY,kısmen,,TEK-KAYNAK
+429,Yat kiralama ve charter firmaları,Charterzentrum,"Yachtcharter, Firmenevents (1. Klasse Yachten)",charterzentrum.de,DE,,,ASIL,ADAY,kısmen,,SICIL-ONAYLANAMADI; TURKIYE-SAYFASI-YOK
+430,Yat kiralama ve charter firmaları,come4sun yachting,Segeltörn/Kabinencharter Bodrum,https://www.come4sun-yachting.com,?,,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+359,Yat kiralama ve charter firmaları,Dream Yacht Charter,çevrimiçi charter pazaryeri/aracı,https://www.dreamyachtcharter.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+360,Yat kiralama ve charter firmaları,European Yacht Brokers,Broker,europeanyachtbrokers.com,UK?,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+362,Yat kiralama ve charter firmaları,Frankonia Yachtcharter,çevrimiçi charter pazaryeri/aracı,https://www.frankonia-yachtcharter.de,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+432,Yat kiralama ve charter firmaları,Goolets d.o.o.,Süper yat/gulet charter (show katılımcısı),https://goolets.net,SI (yalnız Charter Show listesi; DOĞRULANMADI),,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+433,Yat kiralama ve charter firmaları,Gulet Cruises Deutschland,Kandidat (nur Listenfund),,?,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+434,Yat kiralama ve charter firmaları,Gulet Touristik,Kandidat (nur Listenfund),,?,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+438,Yat kiralama ve charter firmaları,HHH Yachting,"Segeltörn, Mitsegeln, Yachtcharter",hhhyachting.de,DE,,Denizcilik kulüpleri ve yelken okulları; Tur operatörleri,ASIL,ADAY,kısmen,,TEK-KAYNAK
+372,Yat kiralama ve charter firmaları,Ilios-Yachting ltd,charter acentesi (Türkiye uzmanı),https://ilios-yachtcharter.com,?,,Denizcilik kulüpleri ve yelken okulları,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+439,Yat kiralama ve charter firmaları,Le Rotte di Portolano (LRDP Group Srl),Yat/katamaran charter (show katılımcısı),https://www.rottediportolano.com,IT (yalnız Charter Show listesi; DOĞRULANMADI),,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+440,Yat kiralama ve charter firmaları,Maestros Yachting (Inh. Margit Meier),Yachtcharter,https://maestros-yachting.de,DE,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+378,Yat kiralama ve charter firmaları,"Mouratti Marine (Yacht Agency Services, Kos)",Yat acentesi (show katılımcısı),https://www.mourattitours.com,GR (yalnız Charter Show listesi; DOĞRULANMADI),,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+441,Yat kiralama ve charter firmaları,Nautic-Tours,Charterbüro (hausboot/segelyacht),nautic-tours.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK; TURKIYE-SAYFASI-OKUNMADI
+383,Yat kiralama ve charter firmaları,Navigare Yachting,charter acentesi,https://navigare-yachting.com/de,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+442,Yat kiralama ve charter firmaları,On Board Holidays,Gulet/mini cruise operatörü (show katılımcısı),https://onboardholidays.com,ES (yalnız Charter Show listesi; DOĞRULANMADI),,Tur operatörleri,ASIL (çakışma çözüldü),ADAY,doğrulanamadı,,TEK-KAYNAK
+625,Yat kiralama ve charter firmaları,Oneway Segeln (Sedat Akmese),"Oneway-Charter/Mitsegeln (Kategori: ticari, Einzelperson)",https://oneway-segeln.de,TR,,TR iştiraki/ortaklığı (k13 KISMEN),ASIL,ADAY,kısmen,,TEK-KAYNAK
+445,Yat kiralama ve charter firmaları,Reisebüro & Yachtcharter Rüdiger Walpert (ab-und-weg-reisen.de / reisejacht.de),Reisebüro mit Yachtcharter (Gerstungen),https://ab-und-weg-reisen.de,DE,,Seyahat acenteleri,ASIL,ADAY,kısmen,,TEK-KAYNAK
+387,Yat kiralama ve charter firmaları,Sail & Fun Yachtcharter,charter acentesi,https://www.sailfun.de,DE,,,ASIL,ADAY,kısmen,,OKUNAMADI
+446,Yat kiralama ve charter firmaları,Sailing-Classics,Segelreisen,https://www.sailing-classics.com,DE,,Tur operatörleri,ASIL,ADAY,kısmen,,SAYI-YOK
+460,Yat kiralama ve charter firmaları,Sailing360,"Yachtcharter, Segelschule",sailing360.com,HR,,Denizcilik kulüpleri ve yelken okulları,ASIL,ADAY,kısmen,,MERKEZ-HR; SICIL-RESMI-KAYIT-YOK
+447,Yat kiralama ve charter firmaları,SAILNSTAY (Gulet-Kabinencharter),Kandidat (nur Listenfund),,?,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+393,Yat kiralama ve charter firmaları,Smart Yachtcharter,charter acentesi (tek kişi),https://www.smart-yachtcharter.com,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+396,Yat kiralama ve charter firmaları,TOERN.de (mitsegeln-segeltoern.org),Mitsegel-/Charter-Vermittler (Kategori: ticari),https://www.mitsegeln-segeltoern.org,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+402,Yat kiralama ve charter firmaları,WI Yachts (wiyachts.com),"Yachtcharter, eigene Seite für Reiseagenturen",https://www.wiyachts.com,(unbekannt),,Firmalar arası iş platformları (B2B),ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+450,Yat kiralama ve charter firmaları,Windbeutel Reisen,Segeltörn/Mitsegeln,windbeutel-reisen.de,,,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,OKUNAMADI: siteye bağlanılamadı (zaman aşımı)
+451,Yat kiralama ve charter firmaları,Yacht-Urlaub (Ing. Manuel Göschl),Segelreisen (AT),https://www.yacht-urlaub.net,AT,,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+406,Yat kiralama ve charter firmaları,Yachtcharter Woop,charter acentesi (tek kişi),https://yachtcharter-woop.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+407,Yat kiralama ve charter firmaları,Yachtcharter-Connection / Achterspring,Yachtcharter-Agentur,https://yachtcharter-connection.com,DE,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+452,Yat kiralama ve charter firmaları,Bavaria Yacht Charter,charter,https://www.bavaria-yacht-charter.de,DE,,,ASIL,HAYIR,doğrulanamadı,,SAYI-YOK
+257,Yat kiralama ve charter firmaları,Bluevoyagetrips (Eco Travel Shop Ltd),"TR dışı (bu kümenin dışı, Almanya/diğer hedef listesine aktarılmalı)",https://bluevoyagetrips.com/de,UK,,Tur operatörleri,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+409,Yat kiralama ve charter firmaları,Bootstourpiraten,tekne turu/acente,https://bootstourpiraten.de,DE,,,yalnız KISMEN,HAYIR,kısmen,,TEK-KAYNAK
+453,Yat kiralama ve charter firmaları,Cabin Yacht Charter,"TR dışı (bu kümenin dışı, Almanya/diğer hedef listesine aktarılmalı)",https://cabinyachtcharter.com/,SE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+454,Yat kiralama ve charter firmaları,Moorings (Mariner Travel),charter marka temsilcisi,https://www.moorings.com,DE,,,ASIL,HAYIR,kısmen,,SAYI-YOK
+410,Yat kiralama ve charter firmaları,PCO-Yachting,charter acentesi (Baltık),https://www.pco-yachting.com,DE,,,ASIL,HAYIR,doğrulandı,,
+411,Yat kiralama ve charter firmaları,Sailing Office Köln,charter acentesi,https://www.sailing-office.de,DE,,,ASIL,HAYIR,kısmen,,SAYI-YOK
+412,Yat kiralama ve charter firmaları,Sarres-Schockemöhle Yachting,charter acentesi,https://www.sarres.de,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+455,Yat kiralama ve charter firmaları,Seaphoria Yachts,"TR dışı (bu kümenin dışı, Almanya/diğer hedef listesine aktarılmalı)",https://seaphoria-yachts.com/,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+413,Yat kiralama ve charter firmaları,Sun Yachting Germany,charter acentesi,https://www.syg.de,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+414,Yat kiralama ve charter firmaları,TK Charter (TK DevPro UG),charter portal,https://tk-charter.de,DE,,,yalnız KISMEN,HAYIR,kısmen,,TEK-KAYNAK
+415,Yat kiralama ve charter firmaları,Toern.de GmbH (yachtcharter-mittelmeer.com),charter acentesi,https://www.yachtcharter-mittelmeer.com,DE,,,ASIL,HAYIR,kısmen,,SAYI-YOK
+416,Yat kiralama ve charter firmaları,Yachtbooker.de,charter acentesi,https://www.yachtbooker.de,DE?,,,ASIL,HAYIR,doğrulanamadı,,SAYI-YOK
+318,Yat kiralama pazaryerleri,Boat-comparator,Boot-Marktplatz,boat-comparator.com,FR,,,ASIL,EVET,doğrulandı,V2:doğrulandı,
+319,Yat kiralama pazaryerleri,Boataround,Boot-Marktplatz,boataround.com,DE,,,ASIL,EVET,doğrulanamadı,V2:doğrulanamadı,
+133,Yat kiralama pazaryerleri,Camp Cruisers,Boot-Marktplatz,campcruisers.com,DE,,,ASIL,EVET,kısmen,V2:kısmen,
+321,Yat kiralama pazaryerleri,CharterCheck,charter karşılaştırma/aracı portalı,https://www.chartercheck.com,DE,,Yat kiralama ve charter firmaları,ASIL,EVET,doğrulandı,V3:doğrulandı,
+322,Yat kiralama pazaryerleri,Charterpartner,Boot-Marktplatz,charterpartner.com,DE,,,ASIL,EVET,DÜZELTME,V3:DÜZELTME,
+323,Yat kiralama pazaryerleri,Charterwerk,çevrimiçi charter pazaryeri,https://charterwerk.de,AT,,,ASIL,EVET,doğrulandı,V3:doğrulandı,
+328,Yat kiralama pazaryerleri,SamBoat,Boot-Marktplatz,samboat.de,FR,,,ASIL,EVET,doğrulandı,V3:doğrulandı,
+329,Yat kiralama pazaryerleri,Yachtcharterfinder / Euroboats Reisen,charter karşılaştırma + D/A/CH aracısı,https://www.yachtcharterfinder.com,DE (Euroboats); site işleticisi SC,,Yat kiralama ve charter firmaları,ASIL,EVET,doğrulandı,V3:doğrulandı,
+330,Yat kiralama pazaryerleri,Yachtico,Boot-Marktplatz,yachtico.com,"DE (genel merkez Yachtico Inc., Boca Raton FL, ABD)",,,ASIL,EVET,doğrulandı,V3:doğrulandı,
+332,Yat kiralama pazaryerleri,12knots,Boot-Marktplatz,12knots.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+337,Yat kiralama pazaryerleri,AllSail,Boot-Marktplatz,allsail.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+342,Yat kiralama pazaryerleri,Bluecruise.org,Gulet-Portal,bluecruise.org,,,Yat kiralama ve charter firmaları; TR iştiraki/ortaklığı (k13 KISMEN),yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+343,Yat kiralama pazaryerleri,BoatCrowd,çevrimiçi charter pazaryeri/aracı,https://boatcrowd.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+344,Yat kiralama pazaryerleri,Boatico,Boot-Marktplatz,boatico.com,AT,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+345,Yat kiralama pazaryerleri,Boatsy,Boot-Marktplatz,boatsy.net,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+347,Yat kiralama pazaryerleri,Boatyou,Tekne/yat kiralama pazaryeri,boatyou.com,CZ,,,ASIL,ADAY,kısmen,,TURKIYE-SAYFASI-YOK
+348,Yat kiralama pazaryerleri,Booking Manager,çevrimiçi charter pazaryeri/aracı,https://www.booking-manager.com,?,,Firmalar arası iş platformları (B2B),ASIL (çakışma çözüldü),ADAY,doğrulanamadı,,OKUNAMADI
+349,Yat kiralama pazaryerleri,Borrow A Boat,Boot-Marktplatz,borrowaboat.com,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+351,Yat kiralama pazaryerleri,Charterads,Boot-Marktplatz,charterads.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+353,Yat kiralama pazaryerleri,Charterberater,çevrimiçi charter pazaryeri/aracı,https://charterberater.de,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+355,Yat kiralama pazaryerleri,CharterWorld,Yacht-Portal,charterworld.com,,,Yat kiralama ve charter firmaları,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+356,Yat kiralama pazaryerleri,Charteryacht24,çevrimiçi charter pazaryeri/aracı,https://charteryacht24.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+357,Yat kiralama pazaryerleri,CheckYacht,Yacht-Portal,checkyacht.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+358,Yat kiralama pazaryerleri,Click&Boat,Boot-Marktplatz,clickandboat.com,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+363,Yat kiralama pazaryerleri,getanyboat,Boot-Marktplatz,getanyboat.com,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+364,Yat kiralama pazaryerleri,GetBoat,Boot-Marktplatz,getboat.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+365,Yat kiralama pazaryerleri,GlobeSailor,çevrimiçi charter pazaryeri/aracı,https://www.globesailor.de,?,,Yat kiralama ve charter firmaları,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+366,Yat kiralama pazaryerleri,Go2Boat,çevrimiçi charter pazaryeri,https://www.go2boat.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+369,Yat kiralama pazaryerleri,Guletyacht.net,Gulet-Portal,guletyacht.net,,,Yat kiralama ve charter firmaları,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+370,Yat kiralama pazaryerleri,Happycharter,Boot-Marktplatz,happycharter.com,,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+371,Yat kiralama pazaryerleri,Hejboat,çevrimiçi charter pazaryeri/aracı,https://www.hejboat.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+374,Yat kiralama pazaryerleri,JustBoat,Boot-Marktplatz,justboat.app,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+376,Yat kiralama pazaryerleri,Lets2Go,Boot-Marktplatz,lets2go.com,,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+377,Yat kiralama pazaryerleri,MasterCharter,Yacht-Portal,mastercharter.com,,,,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+379,Yat kiralama pazaryerleri,Nautal,çevrimiçi charter pazaryeri/aracı,https://www.nautal.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+380,Yat kiralama pazaryerleri,Nauticalbook,Boot-Marktplatz,nauticalbook.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+381,Yat kiralama pazaryerleri,Nautify,Boot-Marktplatz,nautify.app,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+382,Yat kiralama pazaryerleri,Navega Mediterraneo,Boot-Marktplatz,navegamediterraneo.com,ES,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+386,Yat kiralama pazaryerleri,RYC Rentals,Boot-Marktplatz,rycrentals.com,,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+388,Yat kiralama pazaryerleri,sail.me,Boot-Marktplatz,sailme.com,US,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+389,Yat kiralama pazaryerleri,SailingEurope,Boot-Marktplatz,sailingeurope.com,,,Yat kiralama ve charter firmaları,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+390,Yat kiralama pazaryerleri,Sailogy,çevrimiçi charter pazaryeri/aracı,https://www.sailogy.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+448,Yat kiralama pazaryerleri,sailoo,Plattform Mitsegeln (CH),https://www.sailoo.eu,CH,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+391,Yat kiralama pazaryerleri,Sailsquare,çevrimiçi charter pazaryeri/aracı,https://www.sailsquare.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+395,Yat kiralama pazaryerleri,TOERN.de (Mitsegeln-Portal),Portal Mitsegeln/Yachtcharter,https://www.toern.de,DE,,Yat kiralama ve charter firmaları,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+397,Yat kiralama pazaryerleri,Toernfinder,çevrimiçi charter pazaryeri/aracı,https://toernfinder.de,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+399,Yat kiralama pazaryerleri,Tubber,çevrimiçi charter pazaryeri/aracı,https://tubber.com,?,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+404,Yat kiralama pazaryerleri,Wrebo,Boot-Marktplatz,wrebo.com,,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+405,Yat kiralama pazaryerleri,Yacht-rent.com,Boot-Marktplatz,yacht-rent.com,HR,,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+456,Denizcilik kulüpleri ve yelken okulları,BAC Boot-Akademie (Boot-Akademie Frankfurt),"Segelschule (Kategori: okul; ticari: EVET, ücretli Segelreise)",https://www.bootakademie.de,DE,,Yat kiralama ve charter firmaları,ASIL,EVET,doğrulandı,,
+458,Denizcilik kulüpleri ve yelken okulları,Segel- und Motorbootschule Ludwigshafen am Bodensee (Inh. Andreas Schuster),"Segelschule (Kategori: okul; ticari: EVET, ücretli Törns)",https://segelschule-ludwigshafen.de,DE,,Yat kiralama ve charter firmaları,ASIL,EVET,doğrulandı,,
+459,Denizcilik kulüpleri ve yelken okulları,Segelschule Yachtcharter Sipplingen,"Segelschule + Yachtcharter (Kategori: okul; ticari: EVET, ücretli Törns)",https://www.segelschule-sipplingen.de,DE,,Yat kiralama ve charter firmaları,ASIL,EVET,doğrulandı,,
+436,Denizcilik kulüpleri ve yelken okulları,HandGegenKoje,Mitsegel-Börse,https://www.handgegenkoje.de,DE?,,Yat kiralama pazaryerleri,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+437,Denizcilik kulüpleri ve yelken okulları,HELMSail Yachting Worldwide,Segelreisen/Skippertraining,https://www.helmsail.de,DE,,Yat kiralama ve charter firmaları; Tur operatörleri,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+461,Denizcilik kulüpleri ve yelken okulları,Fleuth-Sailing,charter acentesi + yelken okulu,https://www.fleuth-sailing.de,DE,,Yat kiralama ve charter firmaları,ASIL (çakışma çözüldü),HAYIR,doğrulandı,,
+498,Denizcilik kulüpleri ve yelken okulları,KHSO Oberrhein e.V.,kulüp,https://www.khso.de,DE,,Dernekler ve meslek birlikleri,ASIL,HAYIR,kısmen,,SAYI-YOK
+500,Denizcilik kulüpleri ve yelken okulları,Kreuzer Yacht Club Deutschland e.V. (KYCD),kulüp,https://kycd.de,DE,,Dernekler ve meslek birlikleri,ASIL,HAYIR,kısmen,,TEK-KAYNAK (Wikipedia sayfası yok/404)
+462,Denizcilik kulüpleri ve yelken okulları,Sailingcenter Tegernsee,"Segelschule, Segelreisen",sailingcenter.de,DE,,Yat kiralama ve charter firmaları,ASIL,HAYIR,doğrulandı,,
+507,Denizcilik kulüpleri ve yelken okulları,Segelclub Hansa Münster e.V. (SHM),kulüp,https://www.segelclub-hansa.de,DE,,Dernekler ve meslek birlikleri,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+515,Denizcilik kulüpleri ve yelken okulları,Yacht Club Austria (YCA),kulüp,https://www.yca.at,AT,,Dernekler ve meslek birlikleri,ASIL,HAYIR,kısmen,,OKUNAMADI
+518,Firmalar arası iş platformları (B2B),ADAC Reisevertrieb GmbH,Reisebüro-Franchise,https://www.adacreisen.de,DE,,Seyahat acenteleri,ASIL,EVET,doğrulandı,,
+519,Firmalar arası iş platformları (B2B),AER Kooperation GmbH,Reisebüro-Kooperation,https://aerkooperation.de,DE,,Dernekler ve meslek birlikleri,ASIL,EVET,doğrulandı,,
+520,Firmalar arası iş platformları (B2B),Alpha Reisebüro Partner GmbH (HOLIDAY LAND Franchise),Reisebüro-Franchise,https://www.holidayland.de,DE,,Seyahat acenteleri,ASIL,EVET,doğrulandı,,
+521,Firmalar arası iş platformları (B2B),BEST-RMG Reisen Management AG (Best-Reisen / Best Travel Team),Reisebüro-Kooperation,https://www.best-reisen.de,DE,,Dernekler ve meslek birlikleri,ASIL,EVET,doğrulandı,,
+522,Firmalar arası iş platformları (B2B),DER Deutsches Reisebüro GmbH & Co. OHG (DERTOUR Reisebüro / DTPU Franchise),Reisebüro-Kette + Franchise (DER Touristik Partner-Unternehmen),https://www.dertour-reisebuero.de ; https://dtpu-franchise.de,DE,,Seyahat acenteleri,yalnız KISMEN,EVET,doğrulandı,,
+523,Firmalar arası iş platformları (B2B),DERPART Reisevertrieb GmbH,Reisebüro-Kooperation/Franchise (REWE Group),https://www.derpart.com,DE,,Dernekler ve meslek birlikleri; Seyahat acenteleri,ASIL,EVET,doğrulandı,,
+525,Firmalar arası iş platformları (B2B),LMX Touristik / Urlaub! for you by LMX,Last-Minute-Veranstalter/Vertrieb,https://www.lmx.de,DE,,Tur operatörleri,yalnız KISMEN,EVET,doğrulandı,,
+526,Firmalar arası iş platformları (B2B),Lufthansa City Center Reisebüropartner GmbH,Reisebüro-Franchise/Kooperation,https://lufthansa-city-center.com,DE,,Seyahat acenteleri,ASIL,EVET,doğrulandı,,
+527,Firmalar arası iş platformları (B2B),NEES-REISEN AG (TOUR VITAL),Reisebüro-Kooperation,https://www.tourvital.de,DE,,Dernekler ve meslek birlikleri,ASIL,EVET,doğrulandı,,
+528,Firmalar arası iş platformları (B2B),Pro Tours GmbH (Pro Tours / proMobil),Reisebüro-Kooperation (DTPS-Verbund),https://protours.de,DE,,Dernekler ve meslek birlikleri,ASIL,EVET,doğrulandı,,
+529,Firmalar arası iş platformları (B2B),Reisecenter alltours GmbH,Reisebüro-Kette + Franchise,https://www.alltours-reisecenter.de,DE,,Seyahat acenteleri,yalnız KISMEN,EVET,doğrulandı,,
+530,Firmalar arası iş platformları (B2B),Reiseland GmbH & Co. KG (Reiseland / RTK-Gruppe),Reisebüro-Franchise/Kette,https://www.reiseland.de,DE,,Seyahat acenteleri,ASIL,EVET,doğrulandı,,
+531,Firmalar arası iş platformları (B2B),RT/Raiffeisen Touristik Group GmbH (RT-Reisen),Reisebüro-Kette/Veranstalter-Gruppe der Raiffeisenbanken,https://rtrtg.de,DE,,Tur operatörleri; Seyahat acenteleri,yalnız KISMEN,EVET,doğrulandı,,
+532,Firmalar arası iş platformları (B2B),Schmetterling International GmbH & Co. KG,Reisebüro-Kooperation/Franchise,https://www.schmetterling.de,DE,,Dernekler ve meslek birlikleri,ASIL,EVET,doğrulandı,,
+533,Firmalar arası iş platformları (B2B),STR Destination Handling (VeryMed DMC Türkei),DMC / Gruppenreisen Incoming,https://str-destination.de,DE,,Tur operatörleri,ASIL,EVET,doğrulandı,,
+535,Firmalar arası iş platformları (B2B),TourContact Reisebüro Cooperation GmbH & Co. KG,Reisebüro-Kooperation (DTPS),https://www.tourcontact.com,DE,,Dernekler ve meslek birlikleri,ASIL,EVET,doğrulandı,,
+536,Firmalar arası iş platformları (B2B),TSS Touristik Service System GmbH (TSS Group),Reisebüro-Kooperation,https://www.tss-group.eu,DE,,Dernekler ve meslek birlikleri,ASIL,EVET,doğrulandı,,
+538,Firmalar arası iş platformları (B2B),TUI TRAVEL Star GmbH,Reisebüro-Kooperation,https://www.tui-travelstar.de,DE,,Dernekler ve meslek birlikleri,ASIL,EVET,doğrulandı,,
+540,Firmalar arası iş platformları (B2B),ATLAS (Reisebüro-Kooperation) – nicht gefunden,Kooperation (behauptet im Auftrag),,,,Dernekler ve meslek birlikleri,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+296,Firmalar arası iş platformları (B2B),CliP Reisebüro (CliP Reisen),Reisebüro Hannover mit Partnerprogramm für Reisebüros,https://clip-reisen.com,DE,,Seyahat acenteleri,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+591,Firmalar arası iş platformları (B2B),Corendon Touristic Turizm,Incoming-Agentur/DMC Türkei (serviert Reisebüros D/A/CH),https://corendon.com.tr,TR,,TR iştiraki/ortaklığı (k13 KISMEN),ASIL,ADAY,kısmen,,KURUM-BEYANI
+542,Firmalar arası iş platformları (B2B),DERTOUR Partner-Service GmbH & Co. KG (DTPS),"Einkaufs-/Servicegesellschaft der Kooperationen (Pro Tours, TourContact, DTPU, Deutscher Reisering u.a.)",https://dtps.de,DE,,Dernekler ve meslek birlikleri,ASIL,ADAY,kısmen,,TEK-KAYNAK
+70,Firmalar arası iş platformları (B2B),"Reisenonline Fernweh GmbH & Co. KG (gruppenreisen.de, rundreisen.de)",Gruppen-/Rundreisen-Portal (Veranstalter-/Vermittlerstatus belirsiz),https://www.gruppenreisen.de,DE,,Tur operatörleri; Online seyahat platformları (OTA),yalnız KISMEN,ADAY,kısmen,,KURUM-BEYANI
+549,Firmalar arası iş platformları (B2B),Sabre (Deutschland Marketing GmbH Berlin),B2B GDS,https://www.sabre.com,US/DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+550,Firmalar arası iş platformları (B2B),schauinsland reisevertriebs gmbh (Schauinsland-Reisen-Partner / schauinsland-reisebuero.de),Reisebüro-Kooperation,https://www.schauinsland-reisebuero.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+250,Firmalar arası iş platformları (B2B),Tourist.com Partners,Buchungssoftware,partners.tourist.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+551,Firmalar arası iş platformları (B2B),Amadeus Germany GmbH,B2B-Vertriebs-/Buchungssystem (GDS),https://amadeus.com/de,DE,,,ASIL,HAYIR,kısmen,,OKUNAMADI
+552,Firmalar arası iş platformları (B2B),Amadeus Leisure IT GmbH (ehem. TravelTainment GmbH),B2B-Reisebüro-Buchungssystem/IBE,https://www.traveltainment.com,DE,,,ASIL,HAYIR,kısmen,,OKUNAMADI
+553,Firmalar arası iş platformları (B2B),BEWOTEC Software Entwicklungs- und Vertriebs-GmbH,B2B Reisebüro-Software (myJACK),https://bewotec.de,DE,,,ASIL,HAYIR,doğrulandı,,
+554,Firmalar arası iş platformları (B2B),GIATA GmbH,B2B Hotel-/Content-Daten,https://www.giata.com,DE,,,ASIL,HAYIR,doğrulanamadı,,OKUNAMADI
+555,Firmalar arası iş platformları (B2B),ISO Software Systeme GmbH (ISO-Gruppe),B2B Software für Reisebüro-Kooperationen,https://www.iso-gruppe.com,DE,,,ASIL,HAYIR,doğrulandı,,
+557,Firmalar arası iş platformları (B2B),Peakwork GmbH,B2B Buchungsplattform (Dynamic Packaging),https://www.peakwork.com,DE,,,ASIL,HAYIR,doğrulandı,,
+541,Dernekler ve meslek birlikleri,COOP TRR (Cooperation Türkischer Reisebüros),Kooperation türkischer Reisebüros Essen,https://cooptrr.de,DE,,Firmalar arası iş platformları (B2B),ASIL (çakışma çözüldü),ADAY,kısmen,,TEK-KAYNAK
+543,Dernekler ve meslek birlikleri,Deutscher Reisering e.V.,"Reisebüro-Kooperation (Verein, DTPS)",https://www.deutscher-reisering.de,DE,,Firmalar arası iş platformları (B2B),ASIL (çakışma çözüldü),ADAY,kısmen,,TEK-KAYNAK
+471,Dernekler ve meslek birlikleri,Multihull Deutschland e.V.,dernek/topluluk,https://multihull-verein.de,DE,,Denizcilik kulüpleri ve yelken okulları,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+487,Dernekler ve meslek birlikleri,asr Allianz Selbständiger Reiseunternehmen – Bundesverband e.V.,Verband,https://asr-berlin.de,DE,,Firmalar arası iş platformları (B2B),ASIL,HAYIR,kısmen,,TEK-KAYNAK
+491,Dernekler ve meslek birlikleri,BTW Bundesverband der Deutschen Tourismuswirtschaft e.V.,Dachverband,https://www.btw.de,DE,,Firmalar arası iş platformları (B2B),ASIL,HAYIR,kısmen,,TEK-KAYNAK
+494,Dernekler ve meslek birlikleri,Deutscher Segler-Verband (DSV),dernek/federasyon,https://www.dsv.org,DE,,Denizcilik kulüpleri ve yelken okulları,ASIL,HAYIR,doğrulandı,,
+495,Dernekler ve meslek birlikleri,DRV Deutscher Reiseverband e.V.,Verband,https://www.drv.de,DE,,Firmalar arası iş platformları (B2B),ASIL,HAYIR,kısmen,,TEK-KAYNAK
+505,Dernekler ve meslek birlikleri,RDA Internationaler Bustouristik Verband e.V.,Verband (Bus-/Gruppenreisen),https://www.rda.de,DE,,Firmalar arası iş platformları (B2B),ASIL,HAYIR,doğrulandı,,
+509,Dernekler ve meslek birlikleri,Trans-Ocean e.V.,dernek/kulüp,https://www.trans-ocean.org,DE,,Denizcilik kulüpleri ve yelken okulları,ASIL (çakışma çözüldü),HAYIR,kısmen,,SAYI-YOK
+511,Dernekler ve meslek birlikleri,VDC e.V. (Vereinigung Deutscher Yacht-Charterunternehmen),sektör derneği,https://www.vdc.de,DE,,,ASIL,HAYIR,doğrulandı,,
+512,Dernekler ve meslek birlikleri,VDR Verband Deutsches Reisemanagement e.V.,Verband (Geschäftsreisen),https://www.vdr-service.de,DE,,Firmalar arası iş platformları (B2B),ASIL,HAYIR,doğrulandı,,
+514,Dernekler ve meslek birlikleri,VUSR Verband unabhängiger selbstständiger Reiseunternehmen e.V.,Verband,https://vusr.de,DE,,Firmalar arası iş platformları (B2B),ASIL,HAYIR,kısmen,,TEK-KAYNAK
+341,Medya ve yayın kuruluşları,Blauwasser.de,Segel-Portal,blauwasser.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+464,Medya ve yayın kuruluşları,boote-forum.de,forum,https://www.boote-forum.de,DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI (403)
+465,Medya ve yayın kuruluşları,Charter-Forum.com,forum,https://www.charter-forum.com,DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+469,Medya ve yayın kuruluşları,float Magazin,medya/dergi,https://floatmagazin.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+474,Medya ve yayın kuruluşları,Segeln-Forum.de,forum,https://www.segeln-forum.de,DE,,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI (Impressum)
+392,Medya ve yayın kuruluşları,segeln360,Segelportal/Yachtcharter-Vergleich,segeln360.de,DE,,Denizcilik kulüpleri ve yelken okulları; Yat kiralama pazaryerleri; Yat kiralama ve charter firmaları,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+475,Medya ve yayın kuruluşları,SegelReporter (+Podcast),medya/podcast,https://segelreporter.com,DE,,Alternatif pazarlama kanalları,ASIL,ADAY,kısmen,,SAYI-YOK
+476,Medya ve yayın kuruluşları,The Turkiye Guide,Rehber,theturkiyeguide.com,,,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+477,Medya ve yayın kuruluşları,Travellers Archive,Blog,travellersarchive.de,US,,Alternatif pazarlama kanalları,ASIL,ADAY,kısmen,,TEK-KAYNAK
+478,Medya ve yayın kuruluşları,Tuerkei Reiseblog,Rehber/Blog,tuerkeireiseblog.de,,,Alternatif pazarlama kanalları,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+479,Medya ve yayın kuruluşları,Tuerkei-Insider,TR-Rehber,tuerkei-insider.de,,,Alternatif pazarlama kanalları,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+480,Medya ve yayın kuruluşları,TuerkeiLife,Rehber,tuerkeilife.de,DE,,Alternatif pazarlama kanalları,ASIL,ADAY,kısmen,,TEK-KAYNAK
+482,Medya ve yayın kuruluşları,Unaufschiebbar,Blog,unaufschiebbar.de,DE,,Alternatif pazarlama kanalları,ASIL,ADAY,kısmen,,TEK-KAYNAK
+484,Medya ve yayın kuruluşları,Viel-unterwegs,Blog,viel-unterwegs.de,,,Alternatif pazarlama kanalları,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+485,Medya ve yayın kuruluşları,Yacht.de,Magazin,yacht.de,DE,,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+486,Medya ve yayın kuruluşları,ADAC Skipper (Sportschifffahrt-Portal),medya/portal,https://skipper.adac.de,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK (ikinci bağımsız kaynak okunmadı)
+488,Medya ve yayın kuruluşları,boatsinside,dergi,https://boatsinside.de,DE,,,ASIL,HAYIR,kısmen,,SAYI-YOK
+489,Medya ve yayın kuruluşları,BOOT Online (Böck & Partner KG),medya/dizin,https://boot-online.net,AT,,,yalnız KISMEN,HAYIR,kısmen,,TEK-KAYNAK
+490,Medya ve yayın kuruluşları,BOOTE (Magazin),medya/dergi,https://www.boote-magazin.de,DE,,,ASIL,HAYIR,doğrulandı,,
+493,Medya ve yayın kuruluşları,Der PALSTEK,medya/dergi,https://palstek.de,DE,,,ASIL,HAYIR,kısmen,,SAYI-YOK (Türkei içeriği bulunamadı)
+652,Medya ve yayın kuruluşları,GoTürkiye Deutschland (Türkisches Kultur- und Tourismusbüro / Botschaft Kulturabteilung),resmi turizm ofisi,https://go-turkiye.de,TR (DE'de temsil),,TR iştiraki/ortaklığı (k13 KISMEN),yalnız KISMEN,HAYIR,kısmen,,KURUM-BEYANI
+499,Medya ve yayın kuruluşları,Kitesurf-Reisen.eu,Kite blogu,kitesurf-reisen.eu,DE,,Alternatif pazarlama kanalları,ASIL,HAYIR,kısmen,,"Kişisel blog, ticari acente değil"
+506,Medya ve yayın kuruluşları,Reiseforum24,Forum,reiseforum24.com,DE,,,ASIL,HAYIR,kısmen,,Ticari olmayan forum (affiliate'li)
+508,Medya ve yayın kuruluşları,SEGELN (mit Logge & Lot),medya/dergi,https://www.segeln-magazin.de,DE,,,ASIL,HAYIR,kısmen,,SAYI-YOK (Türkei içeriği bulunamadı)
+116,Medya ve yayın kuruluşları,SkipperGuide (Online-Revierführer),wiki/portal,https://www.skipperguide.de,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+513,Medya ve yayın kuruluşları,Vivien und Erhard Forum,Kişisel seyahat blogu/forum,vivien-und-erhard.de,,,Alternatif pazarlama kanalları,ASIL,HAYIR,doğrulanamadı,,Impressum sayfası boş/okunamadı
+516,Medya ve yayın kuruluşları,Yachtfernsehen.com,Online-Segelmagazin,yachtfernsehen.com,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+517,Medya ve yayın kuruluşları,Yachtrevue,medya/dergi,https://www.yachtrevue.at,AT,,,ASIL,HAYIR,kısmen,,SAYI-YOK
+641,Turizm ve yatçılık fuarları,TYBA Yacht Charter Show (Marmaris),fuar (TR),https://www.oceanindependence.com/de/events-and-yacht-shows/tyba-yacht-charter-show/,TR,,TR iştiraki/ortaklığı (k13 KISMEN),ASIL,ADAY,doğrulanamadı,,KURUM-BEYANI
+496,Turizm ve yatçılık fuarları,Hanseboot Hamburg,fuar (SONA ERDİ),https://de.wikipedia.org/wiki/Hanseboot,DE,,,ASIL,HAYIR,kısmen,,
+497,Turizm ve yatçılık fuarları,INTERBOOT Friedrichshafen,fuar,https://www.interboot.de,DE,,,ASIL,HAYIR,kısmen,,SAYI-YOK
+501,Turizm ve yatçılık fuarları,Landesmesse Stuttgart GmbH & Co. KG (CMT Stuttgart),Messeveranstalter,https://www.messe-stuttgart.de/cmt,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+502,Turizm ve yatçılık fuarları,Messe Berlin GmbH (ITB Berlin),Messeveranstalter,https://www.itb.com,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+503,Turizm ve yatçılık fuarları,Messe Düsseldorf GmbH (boot Düsseldorf),Messeveranstalter (Wassersport/Yacht – direkt relevant),https://www.boot.de,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+504,Turizm ve yatçılık fuarları,Messe München GmbH (f.re.e München),Messeveranstalter,https://free-muenchen.de,DE,,,ASIL,HAYIR,kısmen,,TEK-KAYNAK
+431,Sosyal medya ve reklam platformları,Crew-Börse für private Segel-Törns auf Charter-Yachten (Facebook-Gruppe),Facebook grubu,https://www.facebook.com/groups/311712332363364/,bilinmiyor,,Denizcilik kulüpleri ve yelken okulları; Medya ve yayın kuruluşları,ASIL,ADAY,doğrulanamadı,,OKUNAMADI (giriş duvarı)
+449,Sosyal medya ve reklam platformları,segelTube,YouTube kanal dizini,https://segeltube.com,DE,,Medya ve yayın kuruluşları; Alternatif pazarlama kanalları,yalnız KISMEN,ADAY,kısmen,,SAYI-YOK
+90,Sosyal medya ve reklam platformları,Travelzoo,Deal,travelzoo.com,DE (Zweigniederlassung),,Medya ve yayın kuruluşları; Online seyahat platformları (OTA); Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),ADAY,doğrulandı,,
+483,Sosyal medya ve reklam platformları,Vergleich.org,Meta/Test,vergleich.org,,,Medya ve yayın kuruluşları,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+556,Sosyal medya ve reklam platformları,Kompare,Affiliate ağı,kompare.io,,,Alternatif pazarlama kanalları,ASIL (çakışma çözüldü),HAYIR,doğrulanamadı,,OKUNAMADI: Impressum/about boş (7 KB JS iskeleti)
+131,Alternatif pazarlama kanalları,Bilge's Weddings (Bilge Kara-Berisa),Hochzeitsplanerin / Destination Wedding Türkei,https://bilges-weddings.de,DE,,,yalnız KISMEN,EVET,doğrulandı,,
+132,Alternatif pazarlama kanalları,boe.concept (boe concept Türkiye),MICE/Event-Agentur,https://boe-concept.de,DE,,,yalnız KISMEN,EVET,doğrulandı,,
+151,Alternatif pazarlama kanalları,Hochzeit auf Reisen (Stefanie Wacker e.K.),Destination Wedding / Flitterwochen,https://hochzeit-auf-reisen.com,DE,,,yalnız KISMEN,EVET,doğrulandı,,
+226,Alternatif pazarlama kanalları,Kaipo Events / Kaipo Weddings (Büsra Deniz-Sicak),Destination Wedding Planner,https://kaipoweddings.de,DE,,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+230,Alternatif pazarlama kanalları,Maximize Marketing,Incentive/Firmenreisen,maximize-marketing.de,DE,,,yalnız KISMEN,ADAY,kısmen,,Sicil no ikinci kaynakta çıkmadı
+59,Alternatif pazarlama kanalları,mydealz,Deal/Kupon,mydealz.de,DE,,Sosyal medya ve reklam platformları; Medya ve yayın kuruluşları; Online seyahat platformları (OTA),ASIL,ADAY,kısmen,,TEK-KAYNAK
+558,Türkiye merkezli firmalar,Anatolian Tour,Türkiye tur/transfer/otel,anatoliantour.com,TR,Tur operatörleri,Online seyahat platformları (OTA),yalnız KISMEN,EVET,kısmen,,TEK-KAYNAK (TÜRSAB/MERSIS ikinci kaynakta açılmadı)
+559,Türkiye merkezli firmalar,"Ata Yachting (TYBA üye no 0070, ""ATA RÖMORKOR"")",Gulet/motoryat kiralama (TR),https://www.atayat.com.tr,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,kısmen,,TEK-KAYNAK (bağımsız sayfa yalnız ad teyidi)
+560,Türkiye merkezli firmalar,Barbaros Yachting,gulet/yat charter (Almanca site),https://barbarosyachting.com/de,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,EVET,doğrulandı,,
+561,Türkiye merkezli firmalar,Bodex Yachting Ltd.,gulet charter (Almanca site),https://www.bodexyachting.com/de/,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,EVET,doğrulandı,,
+562,Türkiye merkezli firmalar,Bodrum Tour (TYBA üye no 0124) - Blaue Reise Türkei,Gulet/blue cruise acentesi (TR),https://www.blauereiseturkei.com (Almanca alan adı; ana site www.bluecruisebodrum.com),TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,EVET,kısmen,,TEK-KAYNAK
+563,Türkiye merkezli firmalar,Carpe Diem Yatçılık,yat/gulet charter (Almanca site),https://carpediemyachting.com/de,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,doğrulandı,,
+564,Türkiye merkezli firmalar,De Yachting (De Yatçılık),gulet/yat charter (Almanca site),https://deyachting.net/de/,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,EVET,doğrulandı,,
+565,Türkiye merkezli firmalar,E.G.G. Yachting (TYBA üye no 0097),Yat charter acentesi/broker (TR),https://eggyachting.com,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,doğrulandı,,
+566,Türkiye merkezli firmalar,Ekmar Yachting,Yachtcharter (DE-Seite),https://ekmaryachting.com,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,doğrulandı,,
+567,Türkiye merkezli firmalar,Golden Yachting,Yachtcharter (DE-Seiten),https://www.goldenyachting.com/de,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,doğrulandı,,
+568,Türkiye merkezli firmalar,Gulet Bookers Yat (Guletbookers),gulet broker/charter (Almanca site guletbookers.de),https://www.guletbookers.de/,TR,Yat kiralama ve charter firmaları,Firmalar arası iş platformları (B2B),ASIL,EVET,doğrulandı,,
+569,Türkiye merkezli firmalar,Gulet Sailor,gulet charter (Almanca site),https://www.guletsailor.com/de/,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,EVET,doğrulandı,,
+570,Türkiye merkezli firmalar,Guletyat.com / Guletyacht.de (Guletica Yachting Co.),gulet charter + acente ortaklığı (Almanca site),https://www.guletyacht.de/,TR,Yat kiralama ve charter firmaları,Firmalar arası iş platformları (B2B),ASIL,EVET,doğrulandı,,
+571,Türkiye merkezli firmalar,GöcekOnline,Gulet/Yachtcharter (DE-Seiten),https://www.gocekonline.com/de/blaue-reise,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,doğrulandı,,
+572,Türkiye merkezli firmalar,Platin Yatçılık / Platin Yachting,gulet charter (Almanca site platinyachting.de),https://www.platinyachting.de/,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,doğrulandı,,
+573,Türkiye merkezli firmalar,Tengri Yachting (Tengri Seyahat Yatçılık Ltd. Şti.),yat charter (Almanca site),https://tengriyachting.com/de/,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,kısmen,V3:kısmen,SAYI-YOK
+574,Türkiye merkezli firmalar,Yelkenli Yatçılık,yat charter (Almanca site),https://www.yelkenli.com/de/,TR,Yat kiralama ve charter firmaları,,ASIL,EVET,doğrulandı,,
+575,Türkiye merkezli firmalar,4Seasons Transfer,Transfer,4seasonstransfer.com,TR,,,SINIFLANDIRILAMADI,ADAY,kısmen,,"TEK-KAYNAK, sicil yok"
+576,Türkiye merkezli firmalar,Aborda Yachting,gulet/Blaue Reise (Almanca sayfa),https://www.abordayachting.com.tr/de/,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,kısmen,,TEK-KAYNAK
+577,Türkiye merkezli firmalar,Aesthetic Travel (Hair Med Sağlık ve Turizm Hiz. Ltd. Şti.),Haartransplantation/Schönheits-OP Vermittlung,https://aesthetic-travel.de,TR,,,SINIFLANDIRILAMADI,ADAY,doğrulanamadı,,TEK-KAYNAK
+336,Türkiye merkezli firmalar,Alanya Yachts,Boot-Marktplatz TR,alanyayachts.com,,Yat kiralama pazaryerleri,Yat kiralama ve charter firmaları,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+578,Türkiye merkezli firmalar,Alexa Travel (Alexa Golf),Golf Incoming Belek,https://alexagolf.com,TR,Tur operatörleri,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+463,Türkiye merkezli firmalar,Antalya Explore,Antalya rehberi+partner,antalyaexplore.com,,Medya ve yayın kuruluşları,,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI: contact/about-us sayfalarında tüzel kişi çıkmadı
+579,Türkiye merkezli firmalar,Aren Yachting,"Türkiye charter firması, Almanca sayfalı",https://arenyachting.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+580,Türkiye merkezli firmalar,Atalay Tours,Incoming-Veranstalter Side/Antalya,https://atalaytours.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+581,Türkiye merkezli firmalar,Atikol Yachting (Atikol Yatçılık),gulet charter (Almanca site),https://atikolyachting.com/de/,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+582,Türkiye merkezli firmalar,Avuncan Gulet / Blaue Reise Türkei,gulet sahibi/işletmeci (Almanca site),https://blauereisetr.com,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+583,Türkiye merkezli firmalar,Band Yachting,Yachtcharter (DE-Impressum),https://www.bandyachting.com/de,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,kısmen,,OKUNAMADI
+584,Türkiye merkezli firmalar,Bella Yachting (Çözüm Turizm),yat charter (Almanca sayfa),https://www.bellayachting.com/de,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+198,Türkiye merkezli firmalar,Blaue Reise Türkei (blauereiseturkei.com),?,https://blauereiseturkei.com,?,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+340,Türkiye merkezli firmalar,Blauereise.com,Boot-Marktplatz TR,blauereise.com,,Yat kiralama pazaryerleri,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+586,Türkiye merkezli firmalar,Blue Tour Turkey (Romos Travel),Gulet/Motoryacht,https://www.bluetourturkey.com/de/,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+587,Türkiye merkezli firmalar,Blue Voyage Yacht Charter,gulet/yat charter,https://www.bluevoyageyachtcharter.com,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+588,Türkiye merkezli firmalar,Bluecruises Turkey,Blue Cruise/Gulet,https://bluecruisesturkey.com,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+589,Türkiye merkezli firmalar,Boatandtrip,Boot-Marktplatz,boatandtrip.com,TR,Yat kiralama pazaryerleri,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+590,Türkiye merkezli firmalar,Boatmaris,Boot-Marktplatz TR,boatmaris.com,TR,Yat kiralama pazaryerleri,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+346,Türkiye merkezli firmalar,Boattrip Turkey,Boot-Marktplatz TR,boattripturkey.com,,Yat kiralama pazaryerleri,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+592,Türkiye merkezli firmalar,Cosmos Yachting - Boat Holidays Partner Program (DE),acentelik/iş birliği programı,https://cosmosyachting.com/de/boat-holidays-partner-program,TR?,Yat kiralama ve charter firmaları,Firmalar arası iş platformları (B2B),ASIL,ADAY,kısmen,,TEK-KAYNAK
+593,Türkiye merkezli firmalar,Creaos Travel,Incoming/Privatreisen Türkei (DE-Seite),https://creaostravel.com/de/,TR,Tur operatörleri,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+594,Türkiye merkezli firmalar,Dalibay Yachting,"Türkiye charter firması, Almanca sayfalı",https://dalibayyachting.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+35,Türkiye merkezli firmalar,Das Villa,Villa-Portal TR,dasvilla.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+37,Türkiye merkezli firmalar,Enuygun,TR-Portal,enuygun.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+595,Türkiye merkezli firmalar,EOS Yacht Charter (TYBA üye no 104),Yat charter (TR),https://www.eosyachtcharter.com,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+596,Türkiye merkezli firmalar,Esen DMC,DMC/Incoming Gruppen (MICE),https://esendmc.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+38,Türkiye merkezli firmalar,Etstur,TR-Portal,etstur.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+597,Türkiye merkezli firmalar,Event Multiverse,Event/MICE DMC,eventmultiverse.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri; Alternatif pazarlama kanalları,yalnız KISMEN,ADAY,kısmen,,"TEK-KAYNAK, sicil yok"
+598,Türkiye merkezli firmalar,Farout Yachting (Farout Tourism),Gulet-Kreuzfahrten (DE-Seite),https://de.faroutyachting.com,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+46,Türkiye merkezli firmalar,Get Istanbul Tours,Touren-OTA,getistanbultours.com,,Online seyahat platformları (OTA),,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+544,Türkiye merkezli firmalar,Get Turkiye Tours,DMC/B2B,getturkiyetours.com,,Firmalar arası iş platformları (B2B),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+599,Türkiye merkezli firmalar,Gezenthi,Ege tur/transfer/yolcu gemisi,gezenthi.com,TR,Tur operatörleri,,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK; yat ilgisi yok
+600,Türkiye merkezli firmalar,Go Sail Turkey - acente/grup,acentelik/iş birliği programı,https://gosailturkey.com/agents-and-charters/,TR?,Yat kiralama ve charter firmaları,Firmalar arası iş platformları (B2B),ASIL,ADAY,kısmen,,TEK-KAYNAK
+601,Türkiye merkezli firmalar,goantalyatours.com,Incoming-Agentur/DMC Türkei (serviert Reisebüros D/A/CH),https://goantalyatours.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri,ASIL,ADAY,kısmen,,KURUM-BEYANI
+602,Türkiye merkezli firmalar,Golder Travel,Incoming-Agentur/DMC Türkei (serviert Reisebüros D/A/CH),https://www.goldertravel.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri,ASIL,ADAY,kısmen,,KURUM-BEYANI
+603,Türkiye merkezli firmalar,Golf Turkey (Eros Turizm Seyahat Ltd Şti / Eros Travel Ltd UK),Golf Incoming,https://golfturkey.com,TR,Tur operatörleri,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+435,Türkiye merkezli firmalar,Gulet Yacht (guletyacht.de),Kandidat (nur Listenfund),,?,Yat kiralama ve charter firmaları,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+367,Türkiye merkezli firmalar,Gulet.net,Gulet-Portal,gulet.net,,Yat kiralama pazaryerleri,Yat kiralama ve charter firmaları,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+368,Türkiye merkezli firmalar,Guletbroker,Gulet-Broker,guletbroker.com,,Yat kiralama ve charter firmaları,Yat kiralama pazaryerleri,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+604,Türkiye merkezli firmalar,Guletcruises.de (Gulet Cruises),gulet charter (Almanca site),https://guletcruises.de/,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,kısmen,,TEK-KAYNAK
+605,Türkiye merkezli firmalar,GuletPoint - Marmaris,acentelik/iş birliği programı,https://www.guletpoint.com/cooperate-with-us,TR,Yat kiralama ve charter firmaları,Firmalar arası iş platformları (B2B),ASIL,ADAY,kısmen,,TEK-KAYNAK
+606,Türkiye merkezli firmalar,GuletWorld - ortaklık,acentelik/iş birliği programı,https://www.guletworld.com/partnership-cooperation.html,TR,Yat kiralama ve charter firmaları,Firmalar arası iş platformları (B2B),ASIL,ADAY,kısmen,,TEK-KAYNAK
+607,Türkiye merkezli firmalar,Göcek Yachting,"Türkiye charter firması, Almanca sayfalı",https://www.gocekyachting.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+609,Türkiye merkezli firmalar,Hana Travel (Antalya),Incoming-Agentur/DMC Türkei (serviert Reisebüros D/A/CH),https://www.hanatravel.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri,ASIL,ADAY,kısmen,,KURUM-BEYANI
+610,Türkiye merkezli firmalar,Heritage Yachting,gulet charter (DE dil seçeneği),https://heritageyachting.com,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+298,Türkiye merkezli firmalar,HTR Turkey Tours,TR-Reisebuero,htrturkeytours.com,,Seyahat acenteleri,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+611,Türkiye merkezli firmalar,"Ilyas Gulet / Blaue Reise Elpis (kaselpis.com, ilyasgulet.com)",gulet (tek tekne) işletmecisi,https://www.ilyasgulet.com/de/,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+612,Türkiye merkezli firmalar,Jolly Tur,TR-Portal,jollytur.com,TR,Tur operatörleri,Online seyahat platformları (OTA),yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+613,Türkiye merkezli firmalar,Kalkan-Turkey.com,tur/transfer/tekne (Almanca sayfa),https://kalkan-turkey.com/de/,TR,Yat kiralama ve charter firmaları,Tur operatörleri,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+614,Türkiye merkezli firmalar,KAMPA DMC,DMC/Incentive,kampadmc.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri; Alternatif pazarlama kanalları,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK; yat/gulet sayfası okunmadı
+615,Türkiye merkezli firmalar,Karen Yachting,"Türkiye charter firması, Almanca sayfalı",https://www.karenyachting.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+375,Türkiye merkezli firmalar,Katerblue,Boot-Marktplatz TR,katerblue.com,,Yat kiralama pazaryerleri,,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+616,Türkiye merkezli firmalar,Kaya Yachting (.de),"Türkiye charter firması, Almanca sayfalı",https://www.kayayachting.de,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+617,Türkiye merkezli firmalar,Kemer Yacht Rental (Teovento Yachting Tours Travel),yat kiralama (Almanca sayfa),https://www.kemeryachtrental.com/de,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+618,Türkiye merkezli firmalar,Limancepte,tekne kiralama pazaryeri (Almanca site),https://www.limancepte.com/de/,TR,Yat kiralama pazaryerleri,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+619,Türkiye merkezli firmalar,Marmaris Sailing (.com/de),Marmaris çıkışlı bareboat/skipper charter,https://www.marmaris-sailing.com/de/index.php,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+620,Türkiye merkezli firmalar,MedGulets,gulet charter (Almanca site),https://www.medgulets.com/de,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,kısmen,,TEK-KAYNAK
+234,Türkiye merkezli firmalar,Merke Tour / Merke Turizm (TÜRSAB 5780),Kandidat (nur Listenfund),,?,Tur operatörleri,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+621,Türkiye merkezli firmalar,Most Sailing,"Türkiye charter firması, Almanca sayfalı",https://www.mostsailing.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+622,Türkiye merkezli firmalar,Mıknatıs Yachting,yat charter (Almanca sayfa),https://www.miknatisyachting.com/de/,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,kısmen,,SAYI-YOK
+623,Türkiye merkezli firmalar,Nautilus Yachting,"Türkiye charter firması, Almanca sayfalı",https://www.nautilusyachting.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+624,Türkiye merkezli firmalar,Okeanos Yachting,Yachtcharter,https://www.okeanosyachting.com,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,kısmen,,SAYI-YOK
+60,Türkiye merkezli firmalar,oo.com.tr,TR-Portal,oo.com.tr,,Online seyahat platformları (OTA),,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+626,Türkiye merkezli firmalar,Papasailor,"Türkiye charter firması, Almanca sayfalı",https://papasailor.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+61,Türkiye merkezli firmalar,Pegasus Airlines,Airline,flypgs.com,,Online seyahat platformları (OTA),,tahmini (eski kategoriden),ADAY,doğrulanamadı,,OKUNAMADI
+385,Türkiye merkezli firmalar,Pera Sail,Boot-Marktplatz TR,perasail.com,,Yat kiralama pazaryerleri,,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+627,Türkiye merkezli firmalar,Pitter Yachting,"Türkiye charter firması, Almanca sayfalı",https://www.pitter-yachting.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+444,Türkiye merkezli firmalar,Platin Yachting (platinyachting.de),Kandidat (nur Listenfund),,?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+63,Türkiye merkezli firmalar,Portnature,TR-Portal,portnature.com.tr,,Online seyahat platformları (OTA),,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+64,Türkiye merkezli firmalar,Qlusive Hotel,TR-Portal/Affiliate,qlusive.com.tr,,Sosyal medya ve reklam platformları,Online seyahat platformları (OTA); Alternatif pazarlama kanalları,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+243,Türkiye merkezli firmalar,Romos Travel,Kandidat (nur Listenfund),,?,Tur operatörleri,,tahmini (eski kategoriden),ADAY,doğrulanamadı,,TEK-KAYNAK
+628,Türkiye merkezli firmalar,Romos Travel Agency,DMC/Private & Corporate Türkei,https://romostravel.com,TR,Firmalar arası iş platformları (B2B),,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+629,Türkiye merkezli firmalar,Royal Turkish Travel,Incoming-Agentur/DMC Türkei (serviert Reisebüros D/A/CH),https://royalturkish.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri,ASIL,ADAY,kısmen,,KURUM-BEYANI
+630,Türkiye merkezli firmalar,Sailera Yachting,Yachtcharter,https://sailerayachting.com,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+631,Türkiye merkezli firmalar,Seen Travels,Incoming-Agentur/DMC Türkei (serviert Reisebüros D/A/CH),https://seentravels.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri,ASIL,ADAY,kısmen,,KURUM-BEYANI
+632,Türkiye merkezli firmalar,Setur,TR-Portal,setur.com.tr,TR,Tur operatörleri,Online seyahat platformları (OTA),yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+633,Türkiye merkezli firmalar,Simay Yacht Charters,gulet/yat charter (DE dil seçeneği),https://simayyachtcharters.com,TR,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+634,Türkiye merkezli firmalar,Superyacht Show Türkiye (Göcek),fuar (TR),https://www.superyachtshowturkiye.com,TR,Turizm ve yatçılık fuarları,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+635,Türkiye merkezli firmalar,T.I.T Travel (Topkatours International Tourism Inc),Incoming-Agentur/DMC Türkei (serviert Reisebüros D/A/CH),https://www.tittravel.com,TR,Firmalar arası iş platformları (B2B),Tur operatörleri,ASIL,ADAY,kısmen,,KURUM-BEYANI
+77,Türkiye merkezli firmalar,Tatilbudur,TR-Portal,tatilbudur.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+78,Türkiye merkezli firmalar,Tatilinyeri,Villa-Portal TR,tatilinyeri.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+79,Türkiye merkezli firmalar,TatilKonak,Villa-Portal TR,tatilkonak.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+80,Türkiye merkezli firmalar,TatilSepeti,TR-Portal,tatilsepeti.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+394,Türkiye merkezli firmalar,Tekne-kiralama.com,Boot-Marktplatz TR,tekne-kiralama.com,,Yat kiralama pazaryerleri,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+636,Türkiye merkezli firmalar,Teknevia,Boot-Marktplatz TR,teknevia.com,TR,Yat kiralama pazaryerleri,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+637,Türkiye merkezli firmalar,Travel Atelier / Turkey Weddings (Propertravel Travel Consulting Ltd. Co.),Luxusreisen + Destination Weddings Türkei,https://travelatelier.com,TR,Tur operatörleri,Alternatif pazarlama kanalları,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+91,Türkiye merkezli firmalar,Trendyol Tatil,TR-Portal,trendyol.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+638,Türkiye merkezli firmalar,"turkeireisen.de (TürkeiReisen, TÜRSAB-Lizenz 15681)",Türkei-Spezialist (Impressum Platzhalter),https://turkeireisen.de,TR (muhtemel; Impressum 'bitte ergänzen'),,,SINIFLANDIRILAMADI,ADAY,doğrulanamadı,,TEK-KAYNAK
+400,Türkiye merkezli firmalar,Turkey Boat Rental,Boot-Marktplatz TR,turkeyboatrental.com,,Yat kiralama pazaryerleri,,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+639,Türkiye merkezli firmalar,TurkeYachts,"Türkiye charter firması, Almanca sayfalı",https://turkeyachts.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+640,Türkiye merkezli firmalar,TurkeyTour.net,TR-Rehber,turkeytour.net,TR,Alternatif pazarlama kanalları,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+481,Türkiye merkezli firmalar,TurkeyTravelAgency,TR-Rehber/Affiliate,turkeytravelagency.com,,Sosyal medya ve reklam platformları,Online seyahat platformları (OTA); Alternatif pazarlama kanalları,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+95,Türkiye merkezli firmalar,TurkeyVillaHolidays,Villa-Portal TR,turkeyvillaholidays.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+96,Türkiye merkezli firmalar,Turkish Airlines Holidays,Airline,turkishairlines.com,,Online seyahat platformları (OTA),,yalnız KISMEN,ADAY,doğrulanamadı,,OKUNAMADI
+643,Türkiye merkezli firmalar,Vigo Tours,"tur acentesi, Blaue Reise (Almanca site)",https://vigotours.com/de,TR,Yat kiralama ve charter firmaları,Tur operatörleri,yalnız KISMEN,ADAY,kısmen,,TEK-KAYNAK
+107,Türkiye merkezli firmalar,Villa Sepeti,Villa-Portal TR,villasepeti.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+108,Türkiye merkezli firmalar,Villabuchen,Villa-Portal TR,villabuchen.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+109,Türkiye merkezli firmalar,Villam365,Villa-Portal TR,villam365.com,,Online seyahat platformları (OTA),,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+644,Türkiye merkezli firmalar,Vira Yachting & Tourism Ltd (gulet-tuerkei.com),gulet charter (Almanca site),https://www.gulet-tuerkei.com/,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,kısmen,,OKUNAMADI
+645,Türkiye merkezli firmalar,Viravira,Boot-Marktplatz TR,viravira.co,TR/DE?,Yat kiralama pazaryerleri,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+646,Türkiye merkezli firmalar,Wondergulets (Elit Gulet Ltd),Gulet-Charter,https://wondergulets.com,TR,Yat kiralama ve charter firmaları,Tur operatörleri,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+647,Türkiye merkezli firmalar,Yacht Dünyası,Boot-Marktplatz TR,yachtdunyasi.com,TR,Yat kiralama pazaryerleri,,ASIL,ADAY,doğrulanamadı,,TEK-KAYNAK
+648,Türkiye merkezli firmalar,Yachtcharter Dagen,"Türkiye charter firması, Almanca sayfalı",https://yachtcharter-dagen.de,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+649,Türkiye merkezli firmalar,YachtGöcek,"Türkiye charter firması, Almanca sayfalı",https://yachtgocek.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+650,Türkiye merkezli firmalar,YachtToGo,Boot-Marktplatz,yachttogo.com,TR/DE?,Yat kiralama pazaryerleri,,ASIL,ADAY,kısmen,,TEK-KAYNAK
+408,Türkiye merkezli firmalar,Yatgez,Boot-Marktplatz TR,yatgez.com,,Yat kiralama pazaryerleri,,yalnız KISMEN,ADAY,doğrulanamadı,,TEK-KAYNAK
+651,Türkiye merkezli firmalar,Yildiz Yachting,"Türkiye charter firması, Almanca sayfalı",https://yildizyachting.com,TR?,Yat kiralama ve charter firmaları,,ASIL,ADAY,doğrulanamadı,,OKUNAMADI
+653,Türkiye merkezli firmalar,Türkei Urlaub Hotels,Türkiye otel portalı,turkeiurlaubhotels.de,TR,Online seyahat platformları (OTA),,ASIL,HAYIR,kısmen,,"Gerçek kişi, TR merkezli, Informationsplattform+Affiliate"
+466,Sınıflandırılamadı,Club Blaues Meer Reisen,Kandidat (nur Listenfund),,?,,,SINIFLANDIRILAMADI,ADAY,doğrulanamadı,,TEK-KAYNAK
+608,Sınıflandırılamadı,Hairtravel Deutschland (Inh. Volkan Tufan),Haartransplantation-Vermittler,https://hairtravel.de,TR,,TR iştiraki/ortaklığı (k13 KISMEN),SINIFLANDIRILAMADI,ADAY,doğrulanamadı,,TEK-KAYNAK
+642,Sınıflandırılamadı,Türkisches Kultur- und Tourismusbüro Frankfurt (T.C. Kültür ve Turizm Bakanlığı; TGA/GoTürkiye),Staatl. Tourismusbüro (Türkei),https://goturkiye.com ; https://go-turkiye.de/en,TR,,TR iştiraki/ortaklığı (k13 KISMEN),SINIFLANDIRILAMADI,ADAY,kısmen,,TEK-KAYNAK
+492,Sınıflandırılamadı,Calimera / DERTOUR Hotels & Resorts,Hotelmarke/Clubhotels (DER),https://www.calimera.com,DE,,,SINIFLANDIRILAMADI,HAYIR,doğrulandı,,
